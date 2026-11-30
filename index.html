@@ -1,212 +1,1749 @@
+
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="theme-color" content="#080808">
-  <meta name="description" content="DRIPPINN — Premium streetwear for everyday drip.">
-  <title>DRIPPINN® | Wear Your Confidence</title>
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
-  <style>
-*{box-sizing:border-box} :root{--red:#ed101b;--red2:#b9000b;--black:#070707;--panel:#151515;--muted:#a4a4a4;--white:#f6f5f3} html{scroll-behavior:smooth;scroll-padding-top:90px} body{margin:0;background:#080808;color:#fff;font-family:"DM Sans",Arial,sans-serif} button,a{font:inherit} button{cursor:pointer} a{color:inherit;text-decoration:none}.announcement{height:28px;display:flex;align-items:center;justify-content:center;gap:10px;background:#e20c17;color:#fff;font-size:9px;font-weight:800;letter-spacing:2px}.site-header{height:78px;position:sticky;top:0;z-index:20;display:flex;align-items:center;gap:26px;padding:0 5.2%;background:rgba(5,5,5,.88);backdrop-filter:blur(18px);border-bottom:1px solid rgba(255,255,255,.08)}.wordmark{font-size:27px;font-weight:900;font-style:italic;letter-spacing:-1.5px;white-space:nowrap}.wordmark span{font-size:11px;vertical-align:top;margin-left:2px}.mascot-menu{width:46px;height:46px;border:1px solid #353535;background:#171717;border-radius:50%;padding:3px;overflow:hidden;flex:none}.mascot-menu img{width:100%;height:100%;object-fit:cover;border-radius:50%}.fallback-d{display:none;font-weight:900;color:#f20}.mascot-fallback .fallback-d{display:block}.desktop-nav{display:flex;align-items:center;gap:35px;margin:auto;font-size:13px;font-weight:600;color:#ddd}.desktop-nav a{padding:30px 0;position:relative}.desktop-nav a.active:after,.desktop-nav a:hover:after{content:"";position:absolute;bottom:20px;left:0;width:100%;height:2px;background:var(--red)}.desktop-nav span{color:#aaa}.header-actions{display:flex;align-items:center;gap:17px}.icon-btn{position:relative;width:34px;height:38px;border:0;background:transparent;color:#fff;padding:5px}.icon-btn svg{width:100%;height:100%;fill:none;stroke:currentColor;stroke-width:1.7;stroke-linecap:round;stroke-linejoin:round}.cart-count{position:absolute;right:-4px;top:-3px;background:var(--red);font-size:10px;border-radius:20px;min-width:17px;height:17px;display:grid;place-items:center;font-weight:800}.hero{min-height:790px;position:relative;overflow:hidden;isolation:isolate;background:#080808}.hero-bg,.brand-banner-bg{position:absolute;inset:0;background-image:linear-gradient(90deg,rgba(0,0,0,.5),rgba(0,0,0,.08)),url("assets/desktop-background.jpg");background-size:cover;background-position:center 48%;z-index:-3}.hero-shade{position:absolute;inset:0;background:linear-gradient(90deg,rgba(0,0,0,.9) 0%,rgba(0,0,0,.55) 35%,rgba(0,0,0,.12) 75%),linear-gradient(0deg,#080808 0%,transparent 26%);z-index:-2}.hero-copy{position:relative;z-index:2;padding:115px 0 210px 7.5%;max-width:590px}.eyebrow{font-size:11px;letter-spacing:2.5px;font-weight:800;color:#ddd;margin:0 0 20px}.eyebrow i{display:inline-block;width:28px;height:2px;background:var(--red);vertical-align:middle;margin-right:12px}.hero h1{font-size:clamp(46px,6vw,82px);line-height:.91;letter-spacing:-3.5px;font-weight:900;margin:0;text-transform:uppercase}.hero h1 em,.brand-banner h2 em{font-style:normal;color:var(--red)}.hero-sub{font-size:17px;color:#c5c5c5;line-height:1.5;margin:25px 0 28px}.hero-buttons{display:flex;gap:13px;flex-wrap:wrap}.btn{min-height:48px;padding:0 25px;border-radius:30px;display:inline-flex;align-items:center;justify-content:center;gap:18px;font-size:13px;font-weight:800;border:1px solid transparent;transition:.2s ease}.btn:hover{transform:translateY(-2px)}.btn-red{background:linear-gradient(110deg,#ff1b27,#c9000a);color:white;box-shadow:0 8px 25px rgba(220,0,10,.18)}.btn-outline{border-color:rgba(255,255,255,.65);background:rgba(0,0,0,.22);color:#fff}.hero-mascot{position:absolute;z-index:1;right:7%;bottom:100px;width:min(43vw,570px);max-height:690px;object-fit:contain;object-position:bottom;filter:drop-shadow(0 20px 45px rgba(0,0,0,.6))}.hero-bottomline{position:absolute;left:7.5%;bottom:168px;display:flex;gap:8px}.hero-bottomline span{width:28px;height:6px;border-radius:10px;background:#393939}.hero-bottomline span:first-child{width:42px;background:var(--red)}.hero-categories{position:absolute;z-index:3;left:5%;right:5%;bottom:28px;display:grid;grid-template-columns:repeat(6,1fr);gap:12px}.category-tile{min-height:88px;border:1px solid rgba(255,255,255,.15);border-radius:19px;background:rgba(17,17,17,.82);backdrop-filter:blur(12px);color:#fff;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:7px;transition:.2s}.category-tile b{font-size:24px;font-weight:500}.category-tile span{font-size:12px;font-weight:600}.category-tile:hover,.category-tile.selected{border-color:var(--red);background:rgba(140,0,8,.35);box-shadow:0 0 20px rgba(255,0,20,.12)}.section-wrap{padding-left:6%;padding-right:6%}.shop-section{padding-top:82px;padding-bottom:90px}.section-heading{display:flex;align-items:end;justify-content:space-between;margin-bottom:28px}.section-heading .eyebrow{margin-bottom:8px}.section-heading h2,.newsletter h2{font-size:38px;letter-spacing:-1.5px;margin:0;font-weight:900}.section-heading h2 span{color:var(--red)}.see-all{font-size:13px;color:#ccc}.see-all b{color:var(--red);font-size:19px;margin-left:8px}.product-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:18px}.product-card{background:linear-gradient(145deg,#1a1a1a,#101010);border:1px solid #292929;border-radius:17px;overflow:hidden;position:relative;transition:.25s}.product-card:hover{transform:translateY(-5px);border-color:#555}.product-image{height:310px;position:relative;display:block;background:radial-gradient(ellipse,#303030,#121212 72%);overflow:hidden}.product-image img{width:100%;height:100%;object-fit:contain;padding:12px;transition:transform .4s}.product-card:hover .product-image img{transform:scale(1.045)}.product-badge{position:absolute;top:14px;left:14px;background:var(--red);border-radius:20px;padding:6px 10px;font-size:9px;font-weight:900;letter-spacing:1px}.wish-btn{position:absolute;right:12px;top:12px;border:1px solid #555;background:rgba(0,0,0,.45);color:#fff;border-radius:50%;width:35px;height:35px;font-size:19px}.wish-btn.active{color:#ff2934;border-color:#ff2934}.product-meta{padding:15px 16px 17px}.product-meta h3{font-size:15px;margin:0 0 7px;font-weight:800}.product-meta p{margin:0;color:#aaa;font-size:11px}.product-price{font-size:15px;font-weight:800;margin-top:12px}.product-card-actions{display:flex;gap:8px;margin-top:14px}.product-card-actions button{flex:1;min-height:36px;border-radius:20px;font-size:11px;font-weight:800}.quick-view{background:#eee;color:#111;border:0}.quick-add{background:var(--red);color:white;border:0}.search-bar{display:flex;gap:10px;margin:0 0 22px;padding:8px 12px;border:1px solid #333;border-radius:30px;background:#141414}.search-bar input{flex:1;background:transparent;border:0;outline:0;color:white;padding:8px}.search-bar button{background:transparent;color:#fff;border:0;font-size:22px}.hidden{display:none!important}.brand-banner{position:relative;min-height:370px;overflow:hidden;display:flex;align-items:center;padding:65px 8%;isolation:isolate;border-top:1px solid #222;border-bottom:1px solid #222}.brand-banner-bg{background-image:linear-gradient(90deg,rgba(0,0,0,.92),rgba(0,0,0,.55)),url("assets/desktop-background.jpg");background-position:center 58%}.brand-banner-content{max-width:520px;z-index:2}.brand-banner h2{font-size:clamp(40px,5vw,62px);line-height:.95;margin:0 0 18px;font-weight:900}.brand-banner-content>p:not(.eyebrow){color:#bbb;line-height:1.6;margin-bottom:22px}.banner-mascot{position:absolute;right:10%;bottom:-15%;height:115%;max-width:40%;object-fit:contain;z-index:1}.newsletter{padding-top:65px;padding-bottom:65px;display:flex;justify-content:space-between;align-items:center;gap:25px}.newsletter .eyebrow{margin-bottom:9px}.newsletter h2{font-size:30px}.newsletter p:not(.eyebrow){color:#aaa;font-size:13px}.site-footer{border-top:1px solid #242424;padding:35px 6%;display:flex;align-items:center;gap:25px}.site-footer .wordmark{font-size:22px}.site-footer p{font-size:10px;letter-spacing:2px;color:#999;margin-right:auto}.site-footer small{font-size:10px;color:#777}.side-menu{position:fixed;z-index:50;left:0;top:0;bottom:0;width:min(360px,88vw);background:#101010;border-right:1px solid #333;padding:30px;transform:translateX(-105%);transition:.3s}.side-menu.open{transform:translateX(0)}.side-menu-top{display:flex;justify-content:space-between;align-items:center;font-weight:900;letter-spacing:2px;color:#aaa;margin-bottom:45px}.side-menu>a{display:block;font-size:22px;font-weight:800;padding:15px 0;border-bottom:1px solid #292929}.side-menu>a:hover{color:var(--red)}.side-menu-foot{position:absolute;bottom:30px;font-size:9px;letter-spacing:1.5px;color:#777}.scrim{position:fixed;inset:0;background:rgba(0,0,0,.65);z-index:45;opacity:0;pointer-events:none;transition:.3s}.scrim.show{opacity:1;pointer-events:auto}.close-btn{background:transparent;border:0;color:white;font-size:28px}.modal-backdrop{position:fixed;inset:0;background:rgba(0,0,0,.82);z-index:60;display:none;align-items:center;justify-content:center;padding:25px;backdrop-filter:blur(10px)}.modal-backdrop.open{display:flex}.product-modal{position:relative;width:min(1050px,100%);max-height:92vh;overflow:auto;background:#111;border:1px solid #333;border-radius:22px;display:grid;grid-template-columns:1.05fr .95fr}.modal-close{position:absolute;right:16px;top:12px;z-index:4;border:0;background:#292929;color:#fff;width:35px;height:35px;border-radius:50%;font-size:23px}.modal-gallery{padding:25px;display:grid;grid-template-columns:70px 1fr;gap:13px;min-height:550px}.gallery-thumbs{display:flex;flex-direction:column;gap:10px}.gallery-thumbs button{height:78px;border:1px solid #444;background:#222;border-radius:10px;padding:3px;overflow:hidden}.gallery-thumbs button.active{border:2px solid var(--red)}.gallery-thumbs img{width:100%;height:100%;object-fit:contain}.gallery-main{position:relative;min-height:500px;background:radial-gradient(ellipse,#303030,#101010 70%);border-radius:15px;display:grid;place-items:center;overflow:hidden}.gallery-main>img{width:100%;height:100%;max-height:590px;object-fit:contain}.gallery-tag{position:absolute;left:16px;top:15px;font-size:9px;letter-spacing:1.5px;color:#bbb}.gallery-prev,.gallery-next{position:absolute;top:48%;border:1px solid #555;background:#111b;color:white;border-radius:50%;width:34px;height:34px;font-size:23px}.gallery-prev{left:10px}.gallery-next{right:10px}.modal-info{padding:55px 35px 35px}.modal-info .eyebrow{font-size:9px;color:#999}.modal-info h2{font-size:30px;line-height:1.1;margin:0 0 10px}.price{font-size:25px;font-weight:900;margin-bottom:18px}.modal-description{font-size:13px;color:#aaa;line-height:1.6;margin-bottom:25px}.detail-label{font-size:10px;font-weight:900;letter-spacing:1.2px;margin:18px 0 11px}.detail-label b{color:#999;font-weight:500;margin-left:8px}.colour-dot{width:25px;height:25px;border-radius:50%;background:#eee;border:3px solid #555;box-shadow:0 0 0 1px white}.size-options{display:flex;gap:8px}.size-options button{width:43px;height:40px;border-radius:22px;border:1px solid #444;background:#1b1b1b;color:white;font-size:11px;font-weight:800}.size-options button.chosen,.size-options button:hover{background:var(--red);border-color:var(--red)}.size-note,.shipping-note{font-size:10px;color:#888;line-height:1.5}.modal-buttons{display:flex;gap:10px;margin-top:22px}.modal-buttons .btn{flex:1}.tryon-modal{position:relative;width:min(750px,100%);max-height:92vh;overflow:auto;background:#111;border:1px solid #333;border-radius:22px;padding:30px}.tryon-head{text-align:center}.tryon-head h2{font-size:34px;margin:0}.tryon-head h2 span{color:var(--red)}.tryon-head p{color:#aaa;font-size:12px}.tryon-stage{position:relative;min-height:450px;max-height:65vh;background:radial-gradient(ellipse,#303030,#101010 70%);border-radius:18px;display:grid;place-items:center;overflow:hidden}.tryon-stage img{height:100%;max-height:580px;max-width:100%;object-fit:contain}.tryon-view-buttons{position:absolute;bottom:15px;display:flex;gap:8px}.tryon-view-buttons button{background:#222;border:1px solid #555;color:#fff;padding:9px 20px;border-radius:20px;font-size:11px}.tryon-view-buttons button.active{background:var(--red);border-color:var(--red)}.cart-drawer{position:fixed;right:0;top:0;bottom:0;width:min(420px,100vw);z-index:70;background:#101010;border-left:1px solid #333;padding:25px;transform:translateX(105%);transition:.3s;display:flex;flex-direction:column}.cart-drawer.open{transform:translateX(0)}.drawer-head{display:flex;justify-content:space-between;align-items:center;border-bottom:1px solid #333;padding-bottom:18px}.drawer-head h2{font-size:22px;margin:0}.drawer-head h2 span{font-size:12px;color:#888}.cart-items{flex:1;overflow:auto;padding:18px 0}.empty-cart{color:#888;text-align:center;margin-top:60px;font-size:13px}.cart-row{display:grid;grid-template-columns:72px 1fr auto;gap:12px;padding:12px 0;border-bottom:1px solid #292929}.cart-row img{width:72px;height:85px;object-fit:contain;background:#202020;border-radius:9px}.cart-row h4{margin:4px 0;font-size:13px}.cart-row p{margin:0;color:#999;font-size:11px}.cart-row button{background:transparent;border:0;color:#f55;font-size:11px}.cart-total{border-top:1px solid #333;padding-top:18px}.cart-total>div{display:flex;justify-content:space-between;margin-bottom:18px}.checkout-btn{width:100%;border:0}.cart-total small{display:block;color:#777;text-align:center;margin-top:12px;font-size:10px}.toast{position:fixed;bottom:25px;left:50%;transform:translate(-50%,20px);z-index:100;background:#eee;color:#111;padding:12px 20px;border-radius:30px;font-size:12px;font-weight:800;opacity:0;pointer-events:none;transition:.25s}.toast.show{opacity:1;transform:translate(-50%,0)}
-@media(max-width:900px){.desktop-nav{gap:17px}.hero{min-height:720px}.hero-copy{padding-top:95px}.hero-mascot{right:1%;width:48vw}.product-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.product-image{height:280px}.modal-gallery{min-height:430px}.gallery-main{min-height:400px}}
-@media(max-width:650px){.announcement{font-size:8px;letter-spacing:1.2px}.site-header{height:65px;padding:0 4%;gap:10px}.mascot-menu{width:38px;height:38px}.wordmark{font-size:21px}.desktop-nav{display:none}.header-actions{margin-left:auto;gap:7px}.icon-btn{width:29px;height:34px;padding:4px}.user-trigger{display:none}.hero{min-height:850px}.hero-bg{background-image:linear-gradient(0deg,rgba(0,0,0,.35),rgba(0,0,0,.25)),url("assets/mobile-background.jpg");background-position:center top}.hero-shade{background:linear-gradient(180deg,rgba(0,0,0,.25),rgba(0,0,0,.05) 45%,#080808 88%)}.hero-copy{padding:54px 6% 0;max-width:100%}.hero .eyebrow{font-size:9px;margin-bottom:13px}.hero h1{font-size:43px;letter-spacing:-2px;line-height:.94}.hero-sub{font-size:13px;margin:13px 0 16px}.hero-buttons .btn{min-height:40px;padding:0 17px;font-size:11px}.hero-mascot{width:78vw;right:4%;bottom:145px;max-height:430px}.hero-bottomline{left:6%;bottom:135px}.hero-categories{left:4%;right:4%;bottom:20px;grid-template-columns:repeat(3,1fr);gap:7px}.category-tile{min-height:58px;border-radius:12px;gap:2px}.category-tile b{font-size:18px}.category-tile span{font-size:10px}.section-wrap{padding-left:5%;padding-right:5%}.shop-section{padding-top:55px;padding-bottom:55px}.section-heading h2{font-size:30px}.section-heading .eyebrow{font-size:9px}.product-grid{gap:10px}.product-card{border-radius:12px}.product-image{height:205px}.product-image img{padding:7px}.product-meta{padding:11px}.product-meta h3{font-size:12px}.product-meta p{font-size:9px}.product-price{font-size:13px;margin-top:8px}.product-card-actions{gap:5px;margin-top:10px}.product-card-actions button{min-height:31px;font-size:9px}.wish-btn{width:29px;height:29px;font-size:16px}.product-badge{font-size:7px;padding:5px 7px}.brand-banner{min-height:390px;padding:45px 6%;align-items:flex-start}.brand-banner-content{max-width:75%}.brand-banner h2{font-size:40px}.brand-banner-content>p:not(.eyebrow){font-size:12px}.banner-mascot{right:-8%;height:65%;max-width:52%;bottom:0}.newsletter{padding-top:45px;padding-bottom:45px;display:block}.newsletter h2{font-size:25px}.newsletter .btn{margin-top:15px}.site-footer{padding:25px 5%;flex-wrap:wrap;gap:10px}.site-footer p{width:100%;order:3}.site-footer small{margin-left:auto}.product-modal{display:block;max-height:94vh;border-radius:17px}.modal-gallery{padding:15px;min-height:370px;grid-template-columns:57px 1fr;gap:8px}.gallery-thumbs button{height:65px}.gallery-main{min-height:350px}.modal-info{padding:15px 22px 25px}.modal-info h2{font-size:24px}.price{font-size:21px}.modal-description{font-size:11px;margin-bottom:15px}.modal-buttons .btn{padding:0 13px;font-size:11px}.tryon-modal{padding:22px 14px}.tryon-stage{min-height:400px}.tryon-stage img{max-height:460px}.cart-drawer{padding:20px}.side-menu{padding:25px}.side-menu>a{font-size:19px}}
-@media(min-width:1200px){.hero{min-height:850px}.hero-copy{padding-top:140px}.hero-mascot{width:min(44vw,650px)}}
-  </style>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>DRIPPINN® | Wear Your Confidence</title>
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Anton&family=Montserrat:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+
+<style>
+:root {
+  --red: #f01424;
+  --black: #050505;
+  --white: #fff;
+  --muted: #aaa;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  background: var(--black);
+  color: var(--white);
+  font-family: 'Montserrat', sans-serif;
+  overflow-x: hidden;
+}
+
+button {
+  font-family: inherit;
+  cursor: pointer;
+}
+
+button, a {
+  -webkit-tap-highlight-color: transparent;
+}
+
+img {
+  display: block;
+  max-width: 100%;
+}
+
+.page {
+  display: none;
+  min-height: 100vh;
+  position: relative;
+  animation: pageIn .65s ease both;
+}
+
+.page.active {
+  display: block;
+}
+
+@keyframes pageIn {
+  from { opacity: 0; transform: translateY(15px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+/* NAVIGATION */
+
+.nav-wrap {
+  position: fixed;
+  top: 18px;
+  left: 50%;
+  transform: translateX(-50%);
+  z-index: 1000;
+  width: min(740px, 94%);
+}
+
+.navbar {
+  display: grid;
+  grid-template-columns: 1fr 1.1fr 1fr 1fr;
+  align-items: center;
+  min-height: 78px;
+  padding: 7px 13px;
+  background: rgba(8,8,8,.88);
+  border: 1px solid rgba(255,255,255,.17);
+  border-radius: 60px;
+  backdrop-filter: blur(18px);
+  box-shadow: 0 10px 40px rgba(0,0,0,.4);
+}
+
+.nav-item {
+  border: 0;
+  background: transparent;
+  color: white;
+  height: 65px;
+  border-radius: 45px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 5px;
+  font-size: 11px;
+  font-weight: 800;
+  letter-spacing: 1px;
+  transition: .35s ease;
+  position: relative;
+}
+
+.nav-item .nav-icon {
+  font-size: 24px;
+  line-height: 1;
+}
+
+.nav-item:hover,
+.nav-item.selected {
+  color: var(--red);
+}
+
+.nav-item:hover::before,
+.nav-item.selected::before {
+  content: "";
+  position: absolute;
+  width: 58px;
+  height: 58px;
+  top: -7px;
+  border-radius: 50%;
+  background: var(--red);
+  box-shadow: 0 0 25px rgba(240,20,36,.55);
+  z-index: -1;
+}
+
+.nav-item:hover,
+.nav-item.selected {
+  color: white;
+}
+
+.brand-logo {
+  text-align: center;
+  font-family: 'Anton', sans-serif;
+  font-size: 29px;
+  letter-spacing: -1px;
+  color: white;
+  text-decoration: none;
+  text-shadow: 0 0 15px rgba(255,255,255,.2);
+  white-space: nowrap;
+}
+
+.brand-logo span {
+  color: var(--red);
+  font-family: 'Montserrat', sans-serif;
+  font-size: 12px;
+  vertical-align: top;
+}
+
+/* SHARED BUTTONS */
+
+.red-button {
+  background: var(--red);
+  color: white;
+  border: 1px solid var(--red);
+  padding: 17px 25px;
+  font-weight: 900;
+  font-size: 12px;
+  letter-spacing: 1px;
+  transition: .3s;
+  border-radius: 3px;
+}
+
+.red-button:hover {
+  background: white;
+  color: var(--red);
+  box-shadow: 0 0 30px rgba(240,20,36,.4);
+  transform: translateY(-3px);
+}
+
+.outline-button {
+  background: transparent;
+  color: white;
+  border: 1px solid rgba(255,255,255,.35);
+  padding: 13px 22px;
+  transition: .3s;
+}
+
+.outline-button:hover {
+  border-color: var(--red);
+  color: var(--red);
+}
+
+/* PAGE 1: HOME */
+
+#home {
+  background: #050505 url("assets/home-background.png") center center / cover no-repeat;
+  min-height: 100vh;
+  overflow: hidden;
+}
+
+.home-overlay {
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(90deg, rgba(0,0,0,.5), transparent 70%),
+              linear-gradient(0deg, rgba(0,0,0,.7), transparent 35%);
+  pointer-events: none;
+}
+
+.home-content {
+  position: relative;
+  z-index: 2;
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  padding: 130px 7% 100px;
+}
+
+.home-copy {
+  width: 42%;
+  max-width: 570px;
+  animation: slideLeft 1s ease both;
+}
+
+@keyframes slideLeft {
+  from { opacity: 0; transform: translateX(-45px); }
+  to { opacity: 1; transform: translateX(0); }
+}
+
+.eyebrow {
+  color: var(--red);
+  font-size: 12px;
+  font-weight: 900;
+  letter-spacing: 4px;
+  margin-bottom: 20px;
+}
+
+.home-copy h1 {
+  font-family: 'Anton', sans-serif;
+  font-size: clamp(55px, 7vw, 110px);
+  line-height: .91;
+  text-transform: uppercase;
+  letter-spacing: -2px;
+}
+
+.home-copy h1 span {
+  color: var(--red);
+  display: block;
+}
+
+.home-copy p {
+  color: #ddd;
+  font-size: 14px;
+  line-height: 1.8;
+  margin-top: 24px;
+  max-width: 390px;
+}
+
+.home-mascot {
+  position: absolute;
+  z-index: 3;
+  width: min(32vw, 430px);
+  height: 83%;
+  object-fit: contain;
+  object-position: bottom;
+  right: 8%;
+  bottom: 0;
+  animation: mascotEnter 1.2s cubic-bezier(.2,.8,.2,1) both;
+  filter: drop-shadow(0 0 20px rgba(240,20,36,.2));
+}
+
+@keyframes mascotEnter {
+  from { opacity: 0; transform: translateY(100px) scale(.92); }
+  to { opacity: 1; transform: translateY(0) scale(1); }
+}
+
+.welcome-bubble {
+  position: absolute;
+  z-index: 4;
+  right: 3%;
+  top: 34%;
+  max-width: 230px;
+  background: white;
+  color: #080808;
+  border-radius: 18px 18px 18px 3px;
+  padding: 17px;
+  font-size: 12px;
+  font-weight: 700;
+  line-height: 1.7;
+  opacity: 0;
+  animation: bubbleIn .6s ease 1.2s forwards;
+}
+
+@keyframes bubbleIn {
+  to { opacity: 1; transform: translateY(0); }
+  from { opacity: 0; transform: translateY(15px); }
+}
+
+.home-footer {
+  position: absolute;
+  bottom: 23px;
+  left: 5%;
+  right: 5%;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  border-top: 1px solid rgba(255,255,255,.3);
+  padding-top: 13px;
+  font-size: 10px;
+  letter-spacing: 2px;
+  font-weight: 800;
+  z-index: 4;
+}
+
+.scroll-prompt {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  background: transparent;
+  color: white;
+  border: 0;
+  letter-spacing: 2px;
+  font-size: 11px;
+  font-weight: 800;
+  animation: pulse 1.8s infinite;
+}
+
+@keyframes pulse {
+  50% { transform: translateY(6px); opacity: .65; }
+}
+
+.scroll-mascot {
+  position: absolute;
+  z-index: 5;
+  bottom: -5px;
+  left: 48%;
+  width: 100px;
+  opacity: 0;
+  pointer-events: none;
+}
+
+/* PAGE 2: COLLECTION */
+
+#collection {
+  background: #080808 url("assets/collection-background.png") center center / cover no-repeat;
+  min-height: 100vh;
+  overflow: hidden;
+}
+
+.collection-inner {
+  min-height: 100vh;
+  padding: 135px 7% 55px;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+}
+
+.collection-top {
+  display: flex;
+  justify-content: space-between;
+  font-size: 12px;
+  letter-spacing: 3px;
+  font-weight: 700;
+}
+
+.rack-display {
+  position: relative;
+  width: min(900px, 75vw);
+  height: min(55vh, 480px);
+  margin: 20px auto;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.rack-shirt {
+  width: 29%;
+  height: 95%;
+  object-fit: contain;
+  cursor: pointer;
+  transition: .45s ease;
+  filter: drop-shadow(0 18px 15px rgba(0,0,0,.5));
+  animation: hang 4s ease-in-out infinite;
+}
+
+.rack-shirt:nth-child(2) {
+  animation-delay: -.8s;
+  transform: scale(1.08);
+  z-index: 2;
+}
+
+.rack-shirt:nth-child(3) {
+  animation-delay: -1.5s;
+}
+
+.rack-shirt:hover {
+  transform: translateY(-14px) scale(1.12);
+  filter: drop-shadow(0 0 25px rgba(255,255,255,.25));
+}
+
+@keyframes hang {
+  0%,100% { translate: 0 0; }
+  50% { translate: 0 5px; }
+}
+
+.collection-bottom {
+  border-top: 1px solid rgba(255,255,255,.3);
+  padding-top: 20px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  font-size: 12px;
+  letter-spacing: 2px;
+  font-weight: 700;
+}
+
+.text-link {
+  color: white;
+  border: 0;
+  background: transparent;
+  font-weight: 900;
+  letter-spacing: 2px;
+  font-size: 12px;
+  transition: .3s;
+}
+
+.text-link:hover {
+  color: var(--red);
+}
+
+/* PAGE 3: PRODUCT */
+
+#product {
+  background: #080808 url("assets/product-background.png") center center / cover no-repeat;
+  min-height: 100vh;
+  overflow: hidden;
+}
+
+.product-layout {
+  min-height: 100vh;
+  display: grid;
+  grid-template-columns: 31% 30% 39%;
+  align-items: center;
+  padding: 120px 3% 35px;
+  gap: 15px;
+}
+
+.product-mascot-area {
+  height: 100%;
+  display: flex;
+  align-items: flex-end;
+  justify-content: center;
+  position: relative;
+}
+
+.product-mascot {
+  width: 100%;
+  max-height: 570px;
+  object-fit: contain;
+  object-position: bottom;
+  filter: drop-shadow(0 0 15px rgba(240,20,36,.3));
+}
+
+.product-info {
+  padding: 20px 10px;
+  background: rgba(0,0,0,.4);
+  backdrop-filter: blur(4px);
+}
+
+.product-info .eyebrow {
+  margin-bottom: 13px;
+}
+
+.product-info h1 {
+  font-family: 'Anton', sans-serif;
+  font-size: clamp(30px, 3.5vw, 52px);
+  line-height: 1.05;
+  margin-bottom: 15px;
+}
+
+.product-price {
+  font-size: 28px;
+  font-weight: 900;
+  margin-bottom: 15px;
+}
+
+.product-description {
+  color: #ccc;
+  font-size: 13px;
+  line-height: 1.8;
+  margin-bottom: 20px;
+}
+
+.detail-line {
+  display: flex;
+  justify-content: space-between;
+  padding: 15px 0;
+  border-top: 1px solid rgba(255,255,255,.2);
+  font-size: 12px;
+  font-weight: 800;
+  letter-spacing: 1px;
+}
+
+.size-options {
+  display: flex;
+  gap: 10px;
+  margin: 15px 0 24px;
+}
+
+.size-button {
+  width: 48px;
+  height: 43px;
+  color: white;
+  background: transparent;
+  border: 1px solid rgba(255,255,255,.35);
+  font-weight: 800;
+  transition: .25s;
+}
+
+.size-button.active,
+.size-button:hover {
+  background: var(--red);
+  border-color: var(--red);
+}
+
+.add-button {
+  width: 100%;
+  padding: 19px 10px;
+  font-size: 13px;
+}
+
+.product-viewer {
+  height: 570px;
+  min-width: 0;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  position: relative;
+}
+
+.product-image-wrap {
+  width: 100%;
+  height: 440px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  overflow: hidden;
+}
+
+.product-image {
+  max-width: 100%;
+  max-height: 100%;
+  object-fit: contain;
+  filter: drop-shadow(0 20px 20px rgba(0,0,0,.5));
+  transition: .45s ease;
+  animation: shirtIn .45s ease both;
+}
+
+@keyframes shirtIn {
+  from { opacity: 0; transform: scale(.9) rotateY(15deg); }
+  to { opacity: 1; transform: scale(1) rotateY(0); }
+}
+
+.viewer-controls {
+  display: flex;
+  border: 1px solid rgba(255,255,255,.4);
+  border-radius: 40px;
+  overflow: hidden;
+  background: rgba(0,0,0,.7);
+  margin-top: 10px;
+}
+
+.viewer-button {
+  background: transparent;
+  color: white;
+  border: 0;
+  padding: 14px 22px;
+  font-size: 12px;
+  font-weight: 800;
+  transition: .3s;
+}
+
+.viewer-button.active,
+.viewer-button:hover {
+  background: var(--red);
+}
+
+/* PAGE 4: CART */
+
+#cart {
+  background: #080808 url("assets/cart-background.png") center center / cover no-repeat;
+  min-height: 100vh;
+}
+
+.cart-layout {
+  min-height: 100vh;
+  padding: 145px 4% 45px;
+  display: grid;
+  grid-template-columns: 46% 54%;
+  gap: 20px;
+  align-items: center;
+}
+
+.cart-rack-area {
+  min-height: 500px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  position: relative;
+}
+
+.cart-rack-shirt {
+  width: 65%;
+  max-height: 430px;
+  object-fit: contain;
+  filter: drop-shadow(0 15px 15px rgba(0,0,0,.5));
+  animation: hang 4s ease-in-out infinite;
+}
+
+.cart-content {
+  padding: 10px 2%;
+}
+
+.cart-kicker {
+  color: var(--red);
+  font-weight: 900;
+  margin-bottom: 8px;
+}
+
+.cart-title {
+  font-family: 'Anton', sans-serif;
+  font-size: clamp(48px, 5vw, 75px);
+  margin-bottom: 30px;
+}
+
+.cart-title span {
+  color: var(--red);
+}
+
+.cart-item {
+  display: grid;
+  grid-template-columns: 130px 1fr auto auto;
+  align-items: center;
+  gap: 18px;
+  border: 1px solid rgba(255,255,255,.3);
+  border-radius: 18px;
+  padding: 12px;
+  background: rgba(0,0,0,.65);
+  margin-bottom: 25px;
+}
+
+.cart-item-image {
+  height: 135px;
+  width: 125px;
+  border: 1px solid rgba(255,255,255,.2);
+  border-radius: 12px;
+  background: rgba(255,255,255,.04);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.cart-item-image img {
+  height: 120px;
+  width: 100%;
+  object-fit: contain;
+}
+
+.cart-item-info h3 {
+  font-family: 'Anton', sans-serif;
+  font-size: 22px;
+  margin-bottom: 7px;
+}
+
+.cart-item-info p {
+  font-size: 13px;
+  color: #bbb;
+  margin-bottom: 8px;
+}
+
+.cart-item-info strong {
+  font-size: 20px;
+}
+
+.quantity-control {
+  display: flex;
+  align-items: center;
+  border: 1px solid rgba(255,255,255,.35);
+  border-radius: 10px;
+  overflow: hidden;
+}
+
+.quantity-control button {
+  background: transparent;
+  color: white;
+  border: 0;
+  padding: 9px 12px;
+  font-size: 18px;
+}
+
+.quantity-control span {
+  min-width: 23px;
+  text-align: center;
+}
+
+.remove-button {
+  background: transparent;
+  color: white;
+  border: 0;
+  font-size: 23px;
+  padding: 8px;
+  transition: .3s;
+}
+
+.remove-button:hover {
+  color: var(--red);
+}
+
+.order-summary {
+  width: min(100%, 500px);
+  margin-left: auto;
+  padding: 25px;
+  border: 1px solid rgba(255,255,255,.35);
+  border-radius: 18px;
+  background: rgba(0,0,0,.75);
+}
+
+.order-summary h2 {
+  font-family: 'Anton', sans-serif;
+  font-size: 24px;
+  margin-bottom: 18px;
+}
+
+.summary-line {
+  display: flex;
+  justify-content: space-between;
+  margin: 14px 0;
+  font-size: 14px;
+  color: #ddd;
+}
+
+.summary-total {
+  border-top: 1px solid rgba(255,255,255,.3);
+  padding-top: 18px;
+  margin-top: 20px;
+  font-size: 23px;
+  font-weight: 900;
+  color: white;
+}
+
+.checkout-button {
+  width: 100%;
+  margin-top: 20px;
+}
+
+.continue-shopping {
+  margin-top: 25px;
+  background: transparent;
+  border: 0;
+  color: white;
+  font-weight: 800;
+  font-size: 12px;
+  letter-spacing: 1px;
+}
+
+.continue-shopping:hover {
+  color: var(--red);
+}
+
+.empty-cart {
+  text-align: center;
+  padding: 35px;
+  background: rgba(0,0,0,.7);
+  border: 1px solid rgba(255,255,255,.2);
+  border-radius: 15px;
+}
+
+.empty-cart h2 {
+  font-family: 'Anton', sans-serif;
+  font-size: 32px;
+  margin-bottom: 12px;
+}
+
+.empty-cart p {
+  color: #bbb;
+  font-size: 13px;
+  margin-bottom: 20px;
+}
+
+/* PAGE 5: THANK YOU */
+
+#thankyou {
+  min-height: 100vh;
+  background: #050505 url("assets/thankyou-background.png") center center / cover no-repeat;
+  display: none;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+}
+
+#thankyou.active {
+  display: flex;
+}
+
+.thankyou-overlay {
+  position: absolute;
+  inset: 0;
+  background: rgba(0,0,0,.1);
+}
+
+.thankyou-message {
+  z-index: 2;
+  background: rgba(0,0,0,.65);
+  padding: 25px 35px;
+  border: 1px solid rgba(255,255,255,.2);
+  border-radius: 15px;
+  backdrop-filter: blur(8px);
+  animation: pageIn .6s ease both;
+}
+
+.thankyou-message h1 {
+  font-family: 'Anton', sans-serif;
+  font-size: clamp(45px, 7vw, 80px);
+  color: var(--red);
+}
+
+.thankyou-message p {
+  margin-top: 10px;
+  line-height: 1.8;
+  font-size: 14px;
+}
+
+/* ABOUT */
+
+#about {
+  min-height: 100vh;
+  background: #080808 url("assets/home-background.png") center / cover no-repeat;
+  padding: 160px 8% 80px;
+}
+
+.about-box {
+  max-width: 700px;
+  background: rgba(0,0,0,.78);
+  padding: 45px;
+  border: 1px solid rgba(255,255,255,.2);
+}
+
+.about-box h1 {
+  font-family: 'Anton', sans-serif;
+  font-size: clamp(50px, 7vw, 85px);
+  line-height: 1;
+  margin-bottom: 25px;
+}
+
+.about-box h1 span {
+  color: var(--red);
+}
+
+.about-box p {
+  color: #ccc;
+  line-height: 2;
+  font-size: 14px;
+  margin-bottom: 15px;
+}
+
+/* RESPONSIVE */
+
+@media (max-width: 900px) {
+  .home-copy {
+    width: 52%;
+  }
+
+  .home-mascot {
+    width: 42vw;
+    right: 1%;
+  }
+
+  .welcome-bubble {
+    right: 2%;
+    top: 25%;
+    max-width: 180px;
+  }
+
+  .product-layout {
+    grid-template-columns: 27% 32% 41%;
+    padding-left: 2%;
+    padding-right: 2%;
+  }
+
+  .product-viewer {
+    height: 480px;
+  }
+
+  .product-image-wrap {
+    height: 370px;
+  }
+
+  .cart-layout {
+    grid-template-columns: 38% 62%;
+  }
+
+  .cart-item {
+    grid-template-columns: 90px 1fr auto;
+    gap: 10px;
+  }
+
+  .cart-item-image {
+    width: 90px;
+    height: 110px;
+  }
+
+  .cart-item-image img {
+    height: 100px;
+  }
+
+  .remove-button {
+    grid-column: 3;
+  }
+}
+
+@media (max-width: 650px) {
+  .nav-wrap {
+    top: 10px;
+    width: 96%;
+  }
+
+  .navbar {
+    min-height: 65px;
+    grid-template-columns: 1fr 1fr 1.2fr 1fr;
+    padding: 5px;
+  }
+
+  .nav-item {
+    height: 53px;
+    font-size: 8px;
+    letter-spacing: .5px;
+  }
+
+  .nav-item .nav-icon {
+    font-size: 19px;
+  }
+
+  .nav-item:hover::before,
+  .nav-item.selected::before {
+    width: 46px;
+    height: 46px;
+    top: -3px;
+  }
+
+  .brand-logo {
+    font-size: 20px;
+  }
+
+  .home-content {
+    align-items: flex-start;
+    padding: 145px 7% 100px;
+  }
+
+  .home-copy {
+    width: 100%;
+    position: relative;
+    z-index: 4;
+  }
+
+  .home-copy h1 {
+    font-size: clamp(54px, 14vw, 83px);
+  }
+
+  .home-copy p {
+    max-width: 260px;
+    font-size: 12px;
+  }
+
+  .home-mascot {
+    width: 70vw;
+    height: 53%;
+    right: -5%;
+    bottom: 35px;
+    opacity: .95;
+  }
+
+  .welcome-bubble {
+    top: auto;
+    bottom: 26%;
+    right: 3%;
+    max-width: 165px;
+    font-size: 10px;
+    padding: 12px;
+  }
+
+  .home-footer {
+    font-size: 8px;
+    bottom: 12px;
+    letter-spacing: 1px;
+  }
+
+  .home-footer span:nth-child(2) {
+    display: none;
+  }
+
+  .scroll-prompt {
+    font-size: 8px;
+  }
+
+  .collection-inner {
+    padding: 120px 5% 30px;
+    min-height: 100vh;
+  }
+
+  .collection-top {
+    font-size: 9px;
+    letter-spacing: 1px;
+  }
+
+  .rack-display {
+    width: 100%;
+    height: 42vh;
+  }
+
+  .rack-shirt {
+    width: 34%;
+  }
+
+  .collection-bottom {
+    font-size: 9px;
+    letter-spacing: 1px;
+    gap: 10px;
+  }
+
+  .text-link {
+    font-size: 9px;
+    letter-spacing: 1px;
+  }
+
+  .product-layout {
+    display: flex;
+    flex-direction: column;
+    padding: 110px 6% 35px;
+    gap: 5px;
+  }
+
+  .product-mascot-area {
+    height: 220px;
+    width: 100%;
+  }
+
+  .product-mascot {
+    height: 100%;
+    width: auto;
+    max-width: 85%;
+  }
+
+  .product-info {
+    order: 2;
+    width: 100%;
+    padding: 20px 0;
+  }
+
+  .product-viewer {
+    order: 1;
+    width: 100%;
+    height: 360px;
+  }
+
+  .product-image-wrap {
+    height: 290px;
+  }
+
+  .product-info h1 {
+    font-size: 38px;
+  }
+
+  .product-price {
+    font-size: 24px;
+  }
+
+  .viewer-button {
+    padding: 12px 19px;
+    font-size: 10px;
+  }
+
+  .cart-layout {
+    display: flex;
+    flex-direction: column;
+    padding: 110px 5% 35px;
+    gap: 5px;
+  }
+
+  .cart-rack-area {
+    width: 100%;
+    min-height: 270px;
+  }
+
+  .cart-rack-shirt {
+    width: 55%;
+    max-height: 270px;
+  }
+
+  .cart-content {
+    width: 100%;
+  }
+
+  .cart-title {
+    font-size: 52px;
+    margin-bottom: 18px;
+  }
+
+  .cart-item {
+    grid-template-columns: 80px 1fr auto;
+    padding: 8px;
+    gap: 9px;
+  }
+
+  .cart-item-image {
+    width: 80px;
+    height: 100px;
+  }
+
+  .cart-item-image img {
+    height: 90px;
+  }
+
+  .cart-item-info h3 {
+    font-size: 17px;
+  }
+
+  .cart-item-info p {
+    font-size: 10px;
+  }
+
+  .cart-item-info strong {
+    font-size: 16px;
+  }
+
+  .quantity-control {
+    grid-column: 2;
+    width: fit-content;
+  }
+
+  .quantity-control button {
+    padding: 5px 9px;
+  }
+
+  .remove-button {
+    grid-column: 3;
+    grid-row: 1;
+  }
+
+  .order-summary {
+    padding: 18px;
+  }
+
+  .about-box {
+    padding: 25px;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation-duration: .01ms !important;
+    animation-iteration-count: 1 !important;
+    scroll-behavior: auto !important;
+  }
+}
+</style>
 </head>
+
 <body>
-  <div class="announcement">DRIPPINN® — WEAR YOUR CONFIDENCE <span>•</span> NEW DROP AVAILABLE NOW</div>
 
-  <header class="site-header">
-    <button class="mascot-menu" id="menuToggle" aria-label="Open menu">
-      <img src="assets/mascot-menu.png" alt="DRIPPINN mascot" onerror="this.style.display='none';this.parentElement.classList.add('mascot-fallback')">
-      <span class="fallback-d">D</span>
+<!-- NAVIGATION -->
+<div class="nav-wrap" id="mainNav">
+  <nav class="navbar">
+    <button class="nav-item" onclick="showPage('collection')">
+      <span class="nav-icon">▤</span>
+      <span>COLLECTION</span>
     </button>
-    <a class="wordmark" href="#" data-home>DRIPPINN<span>®</span></a>
-    <nav class="desktop-nav">
-      <a href="#" data-home class="active">Home</a>
-      <a href="#shop" data-shop>Shop <span>⌄</span></a>
-      <a href="#shop" data-category="All">Collections</a>
-      <a href="#about">About</a>
-      <a href="#contact">Contact</a>
-    </nav>
-    <div class="header-actions">
-      <button class="icon-btn" id="searchToggle" aria-label="Search"><svg viewBox="0 0 24 24"><circle cx="10.8" cy="10.8" r="6.8"/><path d="m16 16 5 5"/></svg></button>
-      <button class="icon-btn" id="wishlistToggle" aria-label="Wishlist"><svg viewBox="0 0 24 24"><path d="M20.8 8.8c0 5.2-8.8 11-8.8 11s-8.8-5.8-8.8-11A4.8 4.8 0 0 1 12 6.1a4.8 4.8 0 0 1 8.8 2.7Z"/></svg></button>
-      <button class="icon-btn cart-trigger" id="cartToggle" aria-label="Shopping cart"><svg viewBox="0 0 24 24"><path d="M3 3h2l2.2 12.2a2 2 0 0 0 2 1.6h8.9a2 2 0 0 0 1.9-1.5L22 8H6"/><circle cx="10" cy="21" r="1"/><circle cx="19" cy="21" r="1"/></svg><span class="cart-count" id="cartCount">0</span></button>
-      <button class="icon-btn user-trigger" id="accountToggle" aria-label="Account"><svg viewBox="0 0 24 24"><circle cx="12" cy="7.5" r="4"/><path d="M4 21a8 8 0 0 1 16 0"/></svg></button>
+
+    <button class="nav-item" onclick="showPage('home')" style="background:transparent">
+      <span class="brand-logo">DRIPPINN<span>®</span></span>
+    </button>
+
+    <button class="nav-item" onclick="showPage('about')">
+      <span class="nav-icon">ⓘ</span>
+      <span>ABOUT US</span>
+    </button>
+
+    <button class="nav-item" onclick="showPage('cart')">
+      <span class="nav-icon">♧</span>
+      <span>CART <span id="navCartCount">0</span></span>
+    </button>
+  </nav>
+</div>
+
+<!-- PAGE 1: HOMEPAGE -->
+<section class="page active" id="home">
+  <div class="home-overlay"></div>
+
+  <div class="home-content">
+    <div class="home-copy">
+      <div class="eyebrow">WELCOME TO THE WORLD OF DRIPPINN</div>
+
+      <h1>
+        WEAR YOUR
+        <span>CONFIDENCE.</span>
+      </h1>
+
+      <p>
+        Not just clothing. It's your attitude.
+        Discover the latest DRIPPINN collection.
+      </p>
     </div>
-  </header>
 
-  <aside class="side-menu" id="sideMenu">
-    <div class="side-menu-top"><span>MENU</span><button id="menuClose" class="close-btn">×</button></div>
-    <a href="#" data-home>Home</a><a href="#shop" data-shop>Shop all</a><a href="#shop" data-category="T-Shirts">T-Shirts</a><a href="#about">Our story</a><a href="#contact">Contact</a>
-    <div class="side-menu-foot">DRIPPINN® — WEAR YOUR CONFIDENCE</div>
-  </aside>
-  <div class="scrim" id="scrim"></div>
+    <div class="welcome-bubble">
+      HELLO! Welcome to DRIPPINN.<br>
+      Let's check out our latest collection!
+    </div>
 
-  <main>
-    <section class="hero" id="home">
-      <div class="hero-bg"></div>
-      <div class="hero-shade"></div>
-      <div class="hero-copy">
-        <p class="eyebrow"><i></i> NEW DROP</p>
-        <h1>DISCOVER<br>THE <em>DRIPPINN</em><br>COLLECTION</h1>
-        <p class="hero-sub">Premium streetwear for<br>everyday drip.</p>
-        <div class="hero-buttons">
-          <a class="btn btn-red" href="#shop">Shop Now <span>→</span></a>
-          <a class="btn btn-outline" href="#shop">Explore Drops</a>
+    <img
+      src="assets/mascot-welcome.png"
+      class="home-mascot"
+      alt="DRIPPINN mascot welcoming visitors"
+    >
+  </div>
+
+  <div class="home-footer">
+    <span>⌖ AHMEDABAD / INDIA</span>
+    <span>EST. DRIPPINN</span>
+
+    <button class="scroll-prompt" onclick="showPage('collection')">
+      SCROLL TO EXPLORE ↓
+    </button>
+  </div>
+</section>
+
+<!-- PAGE 2: COLLECTION -->
+<section class="page" id="collection">
+  <div class="collection-inner">
+
+    <div class="collection-top">
+      <span>DRIPPINN SHOWROOM</span>
+      <span>SELECT YOUR STYLE ↓</span>
+    </div>
+
+    <div class="rack-display">
+      <img
+        src="assets/octopus-front.png"
+        class="rack-shirt"
+        alt="Octopus T-shirt front"
+        onclick="openProduct()"
+      >
+
+      <img
+        src="assets/octopus-back.png"
+        class="rack-shirt"
+        alt="Octopus T-shirt back"
+        onclick="openProduct()"
+      >
+
+      <img
+        src="assets/octopus-front.png"
+        class="rack-shirt"
+        alt="Octopus T-shirt"
+        onclick="openProduct()"
+      >
+    </div>
+
+    <div class="collection-bottom">
+      <span>01 PRODUCT AVAILABLE</span>
+
+      <button class="text-link" onclick="openProduct()">
+        DISCOVER THIS PIECE ↗
+      </button>
+    </div>
+
+  </div>
+</section>
+
+<!-- PAGE 3: PRODUCT DETAILS -->
+<section class="page" id="product">
+
+  <div class="product-layout">
+
+    <div class="product-mascot-area">
+      <img
+        src="assets/mascot-welcome.png"
+        class="product-mascot"
+        alt="DRIPPINN mascot"
+      >
+    </div>
+
+    <div class="product-info">
+      <div class="eyebrow">DRIPPINN / DROP 001</div>
+
+      <h1>THE OCTOPUS TEE</h1>
+
+      <div class="product-price">₹1,299</div>
+
+      <p class="product-description">
+        Premium oversized white T-shirt featuring a bold
+        blue chest graphic and detailed octopus back artwork.
+      </p>
+
+      <div class="detail-line">
+        <span>COLOR</span>
+        <span>WHITE ●</span>
+      </div>
+
+      <div class="detail-line">
+        <span>SIZE</span>
+        <span>OVERSIZED FIT</span>
+      </div>
+
+      <div class="size-options">
+        <button class="size-button" onclick="selectSize(this,'S')">S</button>
+        <button class="size-button active" onclick="selectSize(this,'M')">M</button>
+        <button class="size-button" onclick="selectSize(this,'L')">L</button>
+        <button class="size-button" onclick="selectSize(this,'XL')">XL</button>
+      </div>
+
+      <button class="red-button add-button" onclick="addToCart()">
+        ADD TO CART — ₹1,299
+      </button>
+
+      <p style="font-size:9px;letter-spacing:2px;color:#777;margin-top:18px">
+        PREMIUM STREETWEAR / DRIPPINN®
+      </p>
+    </div>
+
+    <div class="product-viewer">
+
+      <div class="product-image-wrap">
+        <img
+          src="assets/octopus-front.png"
+          class="product-image"
+          id="productImage"
+          alt="Octopus T-shirt"
+        >
+      </div>
+
+      <div class="viewer-controls">
+        <button class="viewer-button active" onclick="changeView('front',this)">
+          FRONT
+        </button>
+
+        <button class="viewer-button" onclick="changeView('back',this)">
+          BACK
+        </button>
+
+        <button class="viewer-button" onclick="changeView('model',this)">
+          MODEL
+        </button>
+      </div>
+
+    </div>
+
+  </div>
+</section>
+
+<!-- PAGE 4: CART -->
+<section class="page" id="cart">
+
+  <div class="cart-layout">
+
+    <div class="cart-rack-area">
+      <img
+        src="assets/octopus-front.png"
+        class="cart-rack-shirt"
+        id="cartRackShirt"
+        alt="T-shirt on cart rack"
+      >
+    </div>
+
+    <div class="cart-content">
+
+      <div class="cart-kicker">YOUR CART</div>
+
+      <h1 class="cart-title">
+        CART <span id="cartHeadingCount">(0)</span>
+      </h1>
+
+      <div id="cartItems"></div>
+
+      <div class="order-summary" id="orderSummary" style="display:none">
+        <h2>ORDER SUMMARY</h2>
+
+        <div class="summary-line">
+          <span>Subtotal</span>
+          <span id="subtotal">₹0</span>
         </div>
-      </div>
-      <img class="hero-mascot" src="assets/mascot-full.png" alt="DRIPPINN mascot" onerror="this.style.display='none'">
-      <div class="hero-bottomline"><span></span><span></span><span></span></div>
-      <div class="hero-categories" id="heroCategories">
-        <button class="category-tile selected" data-category="All"><b>▦</b><span>All</span></button>
-        <button class="category-tile" data-category="T-Shirts"><b>♧</b><span>T-Shirts</span></button>
-        <button class="category-tile" data-category="Polos"><b>♧</b><span>Polos</span></button>
-        <button class="category-tile" data-category="Hoodies"><b>♧</b><span>Hoodies</span></button>
-        <button class="category-tile" data-category="Bottoms"><b>♧</b><span>Bottoms</span></button>
-        <button class="category-tile" data-category="Accessories"><b>⌁</b><span>Accessories</span></button>
-      </div>
-    </section>
 
-    <section class="shop-section section-wrap" id="shop">
-      <div class="section-heading">
-        <div><p class="eyebrow"><i></i> THE LATEST</p><h2>New Drop<span>.</span></h2></div>
-        <a href="#shop" class="see-all" data-category="All">View all <b>→</b></a>
-      </div>
-      <div class="search-bar hidden" id="searchBar"><input id="searchInput" type="search" placeholder="Search DRIPPINN products..."><button id="searchClose">×</button></div>
-      <div class="product-grid" id="productGrid"></div>
-    </section>
+        <div class="summary-line">
+          <span>Shipping</span>
+          <span>To be calculated</span>
+        </div>
 
-    <section class="brand-banner" id="about">
-      <div class="brand-banner-bg"></div>
-      <div class="brand-banner-content">
-        <p class="eyebrow">BUILT FOR THE BOLD</p>
-        <h2>WEAR YOUR<br><em>CONFIDENCE.</em></h2>
-        <p>Streetwear made to stand out. Find your fit and make it yours.</p>
-        <a class="btn btn-red" href="#shop">Shop the collection <span>→</span></a>
-      </div>
-      <img src="assets/mascot-full.png" alt="" class="banner-mascot" onerror="this.style.display='none'">
-    </section>
+        <div class="summary-line summary-total">
+          <span>Total</span>
+          <span id="total">₹0</span>
+        </div>
 
-    <section class="newsletter section-wrap" id="contact">
-      <div><p class="eyebrow">STAY IN THE LOOP</p><h2>Get the next drop first.</h2><p>Follow DRIPPINN for new releases and updates.</p></div>
-      <a class="btn btn-outline" href="https://www.instagram.com/" target="_blank" rel="noreferrer">Follow on Instagram ↗</a>
-    </section>
-  </main>
+        <button class="red-button checkout-button" onclick="showThankYou()">
+          ♧ &nbsp; PROCEED TO CHECKOUT →
+        </button>
 
-  <footer class="site-footer"><a class="wordmark" href="#" data-home>DRIPPINN<span>®</span></a><p>WEAR YOUR CONFIDENCE.</p><small>© <span id="year"></span> DRIPPINN. All rights reserved.</small></footer>
+        <p style="color:#888;font-size:10px;margin-top:12px;text-align:center">
+          Payment integration will be added in the final stage.
+        </p>
+      </div>
 
-  <!-- Product detail overlay -->
-  <div class="modal-backdrop" id="productModal">
-    <section class="product-modal">
-      <button class="modal-close" data-close="productModal">×</button>
-      <div class="modal-gallery">
-        <div class="gallery-thumbs" id="galleryThumbs"></div>
-        <div class="gallery-main"><img id="modalImage" src="" alt="Product view"><span class="gallery-tag">DRIPPINN® ORIGINAL</span><button class="gallery-prev" id="galleryPrev">‹</button><button class="gallery-next" id="galleryNext">›</button></div>
-      </div>
-      <div class="modal-info">
-        <p class="eyebrow">DRIPPINN® / NEW DROP</p>
-        <h2 id="modalTitle">Product title</h2><div class="price" id="modalPrice">₹1,299</div>
-        <p class="modal-description" id="modalDescription"></p>
-        <div class="detail-label">COLOUR <b>As pictured</b></div>
-        <div class="colour-dot"></div>
-        <div class="detail-label">SELECT SIZE</div>
-        <div class="size-options" id="sizeOptions"><button>S</button><button>M</button><button class="chosen">L</button><button>XL</button><button>XXL</button></div>
-        <p class="size-note">Oversized / baggy fit. Choose your usual size for a relaxed look.</p>
-        <div class="modal-buttons"><button class="btn btn-red add-cart-modal" id="modalAddCart">Add to Cart</button><button class="btn btn-outline" id="tryOnButton">Try On</button></div>
-        <p class="shipping-note">Secure checkout options can be connected when your store backend is ready.</p>
-      </div>
-    </section>
+      <button class="continue-shopping" onclick="showPage('collection')">
+        ← CONTINUE SHOPPING
+      </button>
+
+    </div>
+
+  </div>
+</section>
+
+<!-- ABOUT PAGE -->
+<section class="page" id="about">
+
+  <div class="about-box">
+    <div class="eyebrow">MORE THAN JUST CLOTHING</div>
+
+    <h1>
+      WEAR YOUR
+      <span>CONFIDENCE.</span>
+    </h1>
+
+    <p>
+      DRIPPINN is a streetwear brand built around individuality,
+      creativity and confidence.
+    </p>
+
+    <p>
+      We believe your outfit should represent your attitude.
+      Every drop is made to help you stand out.
+    </p>
+
+    <p>
+      FROM AHMEDABAD, INDIA.
+      <br>WELCOME TO THE DRIPPINN WORLD.
+    </p>
+
+    <button class="red-button" onclick="showPage('collection')">
+      EXPLORE COLLECTION
+    </button>
   </div>
 
-  <!-- Try-on overlay -->
-  <div class="modal-backdrop" id="tryOnModal">
-    <section class="tryon-modal">
-      <button class="modal-close" data-close="tryOnModal">×</button>
-      <div class="tryon-head"><span class="eyebrow">DRIPPINN FIT STUDIO</span><h2>Try it on<span>.</span></h2><p>Preview the product from the available views.</p></div>
-      <div class="tryon-stage"><img id="tryOnImage" src="" alt="Model wearing product"><div class="tryon-view-buttons"><button data-view="modelFront" class="active">Front</button><button data-view="modelBack">Back</button></div></div>
-    </section>
+</section>
+
+<!-- PAGE 5: THANK YOU -->
+<section class="page" id="thankyou">
+  <div class="thankyou-overlay"></div>
+
+  <div class="thankyou-message">
+    <h1>THANK YOU!</h1>
+    <p>
+      Thank you for choosing DRIPPINN.<br>
+      Your style. Your confidence. Your drip.
+    </p>
+    <p style="color:#aaa;font-size:11px;margin-top:18px">
+      RETURNING TO THE DRIPPINN WORLD...
+    </p>
   </div>
+</section>
 
-  <!-- Cart drawer -->
-  <aside class="cart-drawer" id="cartDrawer">
-    <div class="drawer-head"><h2>Your bag <span id="drawerCount">(0)</span></h2><button class="close-btn" id="cartClose">×</button></div>
-    <div id="cartItems" class="cart-items"><p class="empty-cart">Your bag is waiting for something fresh.</p></div>
-    <div class="cart-total"><div><span>Subtotal</span><strong id="cartSubtotal">₹0</strong></div><button class="btn btn-red checkout-btn" id="checkoutButton">Checkout (coming soon)</button><small>Online payment and COD will be added in the final step.</small></div>
-  </aside>
+<script>
+/* ===================================
+   DRIPPINN WEBSITE JAVASCRIPT
+=================================== */
 
+const PRODUCT_PRICE = 1299;
 
-  <div class="toast" id="toast"></div>
-  <script>
-const PRODUCTS = [
- {id:"octopus",name:"Blue Octopus Graphic Tee",short:"Octopus Graphic Tee",price:1299,category:"T-Shirts",description:"Premium oversized white tee featuring a bold blue octopus graphic across the back and a minimal chest print.",front:"octopus-front.png",back:"octopus-back.png",side:"octopus-side.png",modelFront:"octopus-model-front.png",modelBack:"octopus-model-back.png",badge:"NEW DROP"},
- {id:"touch",name:"Red Touch Graphic Tee",short:"Touch Graphic Tee",price:1299,category:"T-Shirts",description:"Black oversized graphic tee featuring a striking red artwork on the back.",front:"touch-front.png",back:"touch-back.png",side:"touch-side.png",modelFront:"touch-model-front.png",modelBack:"touch-model-back.png",badge:"NEW DROP"}
+let selectedSize = "M";
+
+let cart = {
+  quantity: 0,
+  size: "M"
+};
+
+let currentView = "front";
+
+const pages = [
+  "home",
+  "collection",
+  "product",
+  "cart",
+  "about",
+  "thankyou"
 ];
-const asset = name => `assets/${name}`;
-const $ = s => document.querySelector(s);
-const grid=$("#productGrid"), modal=$("#productModal"), tryModal=$("#tryOnModal");
-let activeProduct=PRODUCTS[0], activeView="front", selectedSize="L", cart=[], wishlist=new Set(), currentCategory="All", galleryViews=[];
-function imageOrFallback(img, name){img.src=asset(name);img.onerror=()=>{img.onerror=null;img.src=asset("product-placeholder.png");img.onerror=()=>{img.style.opacity=".18";img.alt="Add image: "+name;};};}
-function renderProducts(list=PRODUCTS){
- grid.innerHTML="";
- const filtered=list.filter(p=>(currentCategory==="All"||p.category===currentCategory));
- if(!filtered.length){grid.innerHTML='<p class="empty-cart">No products found. Try another search.</p>';return;}
- filtered.forEach(p=>{
-  const card=document.createElement("article");card.className="product-card";
-  card.innerHTML=`<a href="#" class="product-image" data-open="${p.id}"><span class="product-badge">${p.badge}</span><img alt="${p.name}"></a><button class="wish-btn ${wishlist.has(p.id)?"active":""}" data-wish="${p.id}" aria-label="Add to wishlist">${wishlist.has(p.id)?"♥":"♡"}</button><div class="product-meta"><h3>${p.short}</h3><p>Oversized / Baggy Fit</p><div class="product-price">₹${p.price.toLocaleString("en-IN")}</div><div class="product-card-actions"><button class="quick-view" data-open="${p.id}">Quick View</button><button class="quick-add" data-add="${p.id}">Add to Bag</button></div></div>`;
-  imageOrFallback(card.querySelector("img"),p.front);grid.appendChild(card);
- });
-}
-function openProduct(id){activeProduct=PRODUCTS.find(p=>p.id===id)||PRODUCTS[0];activeView="front";selectedSize="L";
- $("#modalTitle").textContent=activeProduct.name;$("#modalPrice").textContent="₹"+activeProduct.price.toLocaleString("en-IN");$("#modalDescription").textContent=activeProduct.description;
- galleryViews=[["front",activeProduct.front],["back",activeProduct.back],["side",activeProduct.side],["model",activeProduct.modelFront]];
- $("#galleryThumbs").innerHTML="";
- galleryViews.forEach(([label,file],i)=>{const b=document.createElement("button");b.className=i===0?"active":"";b.title=label;b.innerHTML="<img alt='"+label+"'>";imageOrFallback(b.querySelector("img"),file);b.addEventListener("click",()=>setGallery(i));$("#galleryThumbs").appendChild(b);});
- setGallery(0);document.querySelectorAll("#sizeOptions button").forEach(b=>b.classList.toggle("chosen",b.textContent===selectedSize));modal.classList.add("open");document.body.style.overflow="hidden";
-}
-function setGallery(i){const v=galleryViews[(i+galleryViews.length)%galleryViews.length];$("#modalImage").alt=activeProduct.name+" "+v[0];imageOrFallback($("#modalImage"),v[1]);$("#galleryThumbs").querySelectorAll("button").forEach((b,j)=>b.classList.toggle("active",j===(i+galleryViews.length)%galleryViews.length));$("#modalImage").dataset.index=(i+galleryViews.length)%galleryViews.length;}
-function closeModal(id){$("#"+id).classList.remove("open");if(!document.querySelector(".modal-backdrop.open"))document.body.style.overflow="";}
-function addToCart(id,size="L"){const p=PRODUCTS.find(x=>x.id===id);if(!p)return;const found=cart.find(x=>x.id===id&&x.size===size);if(found)found.qty++;else cart.push({id,size,qty:1});renderCart();showToast(`${p.short} added to your bag`);}
-function renderCart(){const count=cart.reduce((n,x)=>n+x.qty,0),subtotal=cart.reduce((n,x)=>n+PRODUCTS.find(p=>p.id===x.id).price*x.qty,0);$("#cartCount").textContent=count;$("#drawerCount").textContent=`(${count})`;$("#cartSubtotal").textContent="₹"+subtotal.toLocaleString("en-IN");if(!cart.length){$("#cartItems").innerHTML='<p class="empty-cart">Your bag is waiting for something fresh.</p>';return;}$("#cartItems").innerHTML=cart.map((x,i)=>{const p=PRODUCTS.find(p=>p.id===x.id);return `<div class="cart-row"><img src="${asset(p.front)}" onerror="this.style.opacity='.2'"><div><h4>${p.short}</h4><p>Size: ${x.size} · Qty: ${x.qty}</p><p>₹${(p.price*x.qty).toLocaleString("en-IN")}</p><button data-remove="${i}">Remove</button></div><b>₹${(p.price*x.qty).toLocaleString("en-IN")}</b></div>`;}).join("");}
-function showToast(t){const el=$("#toast");el.textContent=t;el.classList.add("show");clearTimeout(window.toastTimer);window.toastTimer=setTimeout(()=>el.classList.remove("show"),2200);}
-function openTryOn(){const p=activeProduct;imageOrFallback($("#tryOnImage"),p.modelFront);tryModal.classList.add("open");modal.classList.remove("open");}
-function setCategory(cat){currentCategory=cat;document.querySelectorAll(".category-tile").forEach(b=>b.classList.toggle("selected",b.dataset.category===cat));renderProducts();}
-function toggleCart(){ $("#cartDrawer").classList.toggle("open");$("#scrim").classList.toggle("show",$("#cartDrawer").classList.contains("open")); }
-$("#menuToggle").addEventListener("click",()=>{$("#sideMenu").classList.add("open");$("#scrim").classList.add("show");});
-$("#menuClose").addEventListener("click",()=>{$("#sideMenu").classList.remove("open");$("#scrim").classList.remove("show");});
-$("#scrim").addEventListener("click",()=>{$("#sideMenu").classList.remove("open");$("#cartDrawer").classList.remove("open");$("#scrim").classList.remove("show");});
-$("#cartToggle").addEventListener("click",toggleCart);$("#cartClose").addEventListener("click",toggleCart);
-$("#searchToggle").addEventListener("click",()=>{$("#searchBar").classList.toggle("hidden");$("#searchInput").focus();});
-$("#searchClose").addEventListener("click",()=>{$("#searchBar").classList.add("hidden");$("#searchInput").value="";renderProducts();});
-$("#searchInput").addEventListener("input",e=>{const q=e.target.value.toLowerCase();renderProducts(PRODUCTS.filter(p=>(p.name+" "+p.description).toLowerCase().includes(q)));});
-$("#wishlistToggle").addEventListener("click",()=>{const saved=PRODUCTS.filter(p=>wishlist.has(p.id));if(!saved.length)showToast("Your wishlist is empty");else{currentCategory="All";renderProducts(saved);$("#shop").scrollIntoView();}});
-$("#accountToggle").addEventListener("click",()=>showToast("Customer accounts can be connected to your store backend."));
-$("#heroCategories").addEventListener("click",e=>{const b=e.target.closest("[data-category]");if(b){setCategory(b.dataset.category);$("#shop").scrollIntoView();}});
-document.addEventListener("click",e=>{
- const open=e.target.closest("[data-open]");if(open){e.preventDefault();openProduct(open.dataset.open);}
- const add=e.target.closest("[data-add]");if(add)addToCart(add.dataset.add);
- const wish=e.target.closest("[data-wish]");if(wish){const id=wish.dataset.wish;wishlist.has(id)?wishlist.delete(id):wishlist.add(id);renderProducts();}
- const remove=e.target.closest("[data-remove]");if(remove){cart.splice(Number(remove.dataset.remove),1);renderCart();}
- const close=e.target.closest("[data-close]");if(close)closeModal(close.dataset.close);
- const cat=e.target.closest("[data-category]");if(cat&&!cat.closest("#heroCategories")){setCategory(cat.dataset.category);$("#shop").scrollIntoView();}
- const shop=e.target.closest("[data-shop]");if(shop){e.preventDefault();$("#shop").scrollIntoView();}
- const home=e.target.closest("[data-home]");if(home){e.preventDefault();window.scrollTo({top:0,behavior:"smooth"});}
-});
-$("#sizeOptions").addEventListener("click",e=>{if(e.target.tagName==="BUTTON"){selectedSize=e.target.textContent;$("#sizeOptions").querySelectorAll("button").forEach(b=>b.classList.toggle("chosen",b===e.target));}});
-$("#modalAddCart").addEventListener("click",()=>addToCart(activeProduct.id,selectedSize));
-$("#tryOnButton").addEventListener("click",openTryOn);
-$("#galleryPrev").addEventListener("click",()=>setGallery(Number($("#modalImage").dataset.index||0)-1));
-$("#galleryNext").addEventListener("click",()=>setGallery(Number($("#modalImage").dataset.index||0)+1));
-document.querySelectorAll("[data-view]").forEach(b=>b.addEventListener("click",()=>{const file=b.dataset.view==="modelBack"?activeProduct.modelBack:activeProduct.modelFront;imageOrFallback($("#tryOnImage"),file);document.querySelectorAll("[data-view]").forEach(x=>x.classList.toggle("active",x===b));}));
-$("#checkoutButton").addEventListener("click",()=>showToast(cart.length ? "Checkout will be connected in the final step." : "Your bag is empty"));
-document.querySelectorAll(".modal-backdrop").forEach(m=>m.addEventListener("click",e=>{if(e.target===m)closeModal(m.id);}));
-document.addEventListener("keydown",e=>{if(e.key==="Escape"){document.querySelectorAll(".modal-backdrop.open").forEach(m=>closeModal(m.id));$("#sideMenu").classList.remove("open");$("#cartDrawer").classList.remove("open");$("#scrim").classList.remove("show");}});
-$("#year").textContent=new Date().getFullYear();renderProducts();renderCart();
 
-  </script>
+/* PAGE NAVIGATION */
+
+function showPage(pageName) {
+
+  pages.forEach(id => {
+    document.getElementById(id).classList.remove("active");
+  });
+
+  const selectedPage = document.getElementById(pageName);
+
+  selectedPage.classList.add("active");
+
+  document.getElementById("mainNav").style.display =
+    pageName === "thankyou" ? "none" : "block";
+
+  window.scrollTo({
+    top: 0,
+    behavior: "smooth"
+  });
+
+  if (pageName === "cart") {
+    updateCart();
+  }
+
+  updateNavigation(pageName);
+}
+
+/* NAVIGATION HOVER / ACTIVE */
+
+function updateNavigation(pageName) {
+
+  const buttons = document.querySelectorAll(".nav-item");
+
+  buttons.forEach(button => button.classList.remove("selected"));
+
+  const mapping = {
+    collection: 0,
+    home: 1,
+    about: 2,
+    cart: 3
+  };
+
+  if (mapping[pageName] !== undefined) {
+    buttons[mapping[pageName]].classList.add("selected");
+  }
+}
+
+/* OPEN PRODUCT */
+
+function openProduct() {
+  showPage("product");
+}
+
+/* SIZE SELECTION */
+
+function selectSize(button, size) {
+
+  selectedSize = size;
+
+  document.querySelectorAll(".size-button").forEach(btn => {
+    btn.classList.remove("active");
+  });
+
+  button.classList.add("active");
+}
+
+/* FRONT / BACK / MODEL VIEW */
+
+function changeView(view, button) {
+
+  currentView = view;
+
+  const image = document.getElementById("productImage");
+
+  const imageFiles = {
+    front: "assets/octopus-front.png",
+    back: "assets/octopus-back.png",
+    model: "assets/octopus-model.png"
+  };
+
+  image.style.opacity = "0";
+  image.style.transform = "scale(.88)";
+
+  setTimeout(() => {
+
+    image.src = imageFiles[view];
+
+    image.onload = () => {
+      image.style.opacity = "1";
+      image.style.transform = "scale(1)";
+    };
+
+    // If the browser has already cached the image
+    if (image.complete) {
+      image.style.opacity = "1";
+      image.style.transform = "scale(1)";
+    }
+
+  }, 180);
+
+  document.querySelectorAll(".viewer-button").forEach(btn => {
+    btn.classList.remove("active");
+  });
+
+  button.classList.add("active");
+}
+
+/* ADD TO CART */
+
+function addToCart() {
+
+  cart.quantity += 1;
+  cart.size = selectedSize;
+
+  updateCartCount();
+
+  // Open the cart page after adding the product
+  showPage("cart");
+}
+
+/* UPDATE CART COUNT */
+
+function updateCartCount() {
+
+  document.getElementById("navCartCount").textContent = cart.quantity;
+}
+
+/* UPDATE CART PAGE */
+
+function updateCart() {
+
+  const cartItems = document.getElementById("cartItems");
+  const orderSummary = document.getElementById("orderSummary");
+  const cartHeadingCount = document.getElementById("cartHeadingCount");
+  const rackShirt = document.getElementById("cartRackShirt");
+
+  cartHeadingCount.textContent = "(" + cart.quantity + ")";
+
+  updateCartCount();
+
+  if (cart.quantity <= 0) {
+
+    cartItems.innerHTML = `
+      <div class="empty-cart">
+        <h2>YOUR CART IS EMPTY</h2>
+        <p>Looks like you haven't picked your drip yet.</p>
+        <button class="red-button" onclick="showPage('collection')">
+          EXPLORE COLLECTION
+        </button>
+      </div>
+    `;
+
+    orderSummary.style.display = "none";
+    rackShirt.style.display = "none";
+
+    return;
+  }
+
+  rackShirt.style.display = "block";
+
+  cartItems.innerHTML = `
+    <div class="cart-item">
+
+      <div class="cart-item-image">
+        <img src="assets/octopus-front.png" alt="Octopus Tee">
+      </div>
+
+      <div class="cart-item-info">
+        <h3>THE OCTOPUS TEE</h3>
+        <p>White &nbsp; • &nbsp; Size: ${cart.size}</p>
+        <strong>₹${PRODUCT_PRICE.toLocaleString("en-IN")}</strong>
+      </div>
+
+      <div class="quantity-control">
+        <button onclick="changeQuantity(-1)">−</button>
+        <span>${cart.quantity}</span>
+        <button onclick="changeQuantity(1)">+</button>
+      </div>
+
+      <button class="remove-button"
+        onclick="removeFromCart()"
+        title="Remove item">
+        ♧
+      </button>
+
+    </div>
+  `;
+
+  const subtotal = PRODUCT_PRICE * cart.quantity;
+
+  document.getElementById("subtotal").textContent =
+    "₹" + subtotal.toLocaleString("en-IN");
+
+  document.getElementById("total").textContent =
+    "₹" + subtotal.toLocaleString("en-IN");
+
+  orderSummary.style.display = "block";
+}
+
+/* CHANGE QUANTITY */
+
+function changeQuantity(amount) {
+
+  cart.quantity += amount;
+
+  if (cart.quantity < 0) {
+    cart.quantity = 0;
+  }
+
+  updateCart();
+}
+
+/* REMOVE ITEM */
+
+function removeFromCart() {
+
+  cart.quantity = 0;
+
+  updateCart();
+}
+
+/* THANK YOU PAGE */
+
+let thankYouTimer;
+
+function showThankYou() {
+
+  /*
+    This is currently a visual demo only.
+    No payment or real order is processed here.
+    Payment integration will be added later.
+  */
+
+  showPage("thankyou");
+
+  clearTimeout(thankYouTimer);
+
+  thankYouTimer = setTimeout(() => {
+
+    cart.quantity = 0;
+    updateCartCount();
+
+    showPage("home");
+
+  }, 3000);
+}
+
+/* HOMEPAGE WELCOME */
+
+window.addEventListener("load", () => {
+
+  updateCartCount();
+
+  // Keep homepage as the first screen
+  showPage("home");
+
+});
+</script>
+
 </body>
 </html>
