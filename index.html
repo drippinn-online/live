@@ -1,12 +1,15 @@
+
 <!DOCTYPE html>
 <html lang="en">
 <head>
 <meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
 <meta name="theme-color" content="#050505">
+<meta name="description" content="DRIPPINN — Wear Your Confidence. Premium streetwear from Ahmedabad, India.">
 <title>DRIPPINN® | Wear Your Confidence</title>
 
 <link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Anton&family=Montserrat:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
 
 <style>
@@ -14,6 +17,7 @@
   --red: #f01424;
   --black: #050505;
   --white: #fff;
+  --nav-height: 88px;
 }
 
 * {
@@ -22,7 +26,9 @@
   box-sizing: border-box;
 }
 
-html { scroll-behavior: smooth; }
+html {
+  scroll-behavior: smooth;
+}
 
 body {
   background: var(--black);
@@ -31,17 +37,26 @@ body {
   overflow-x: hidden;
 }
 
-button { font: inherit; cursor: pointer; }
-img { display: block; max-width: 100%; }
+button {
+  font: inherit;
+  cursor: pointer;
+}
+
+img {
+  display: block;
+  max-width: 100%;
+}
 
 .page {
   display: none;
   min-height: 100vh;
   position: relative;
-  animation: pageIn .5s ease both;
+  animation: pageIn .45s ease both;
 }
 
-.page.active { display: block; }
+.page.active {
+  display: block;
+}
 
 #home.active,
 #collection.active {
@@ -50,7 +65,7 @@ img { display: block; max-width: 100%; }
 }
 
 @keyframes pageIn {
-  from { opacity: 0; transform: translateY(12px); }
+  from { opacity: 0; transform: translateY(10px); }
   to { opacity: 1; transform: translateY(0); }
 }
 
@@ -60,7 +75,7 @@ img { display: block; max-width: 100%; }
 
 .nav-wrap {
   position: fixed;
-  top: 18px;
+  top: 16px;
   left: 50%;
   transform: translateX(-50%);
   z-index: 1000;
@@ -71,27 +86,37 @@ img { display: block; max-width: 100%; }
   display: grid;
   grid-template-columns: 1fr auto 1fr;
   align-items: center;
-  min-height: 94px;
-  padding: 8px 34px;
-  background: linear-gradient(110deg,rgba(7,7,7,.96),rgba(20,20,20,.91),rgba(5,5,5,.96));
+  min-height: var(--nav-height);
+  padding: 7px 28px;
+  background: linear-gradient(
+    110deg,
+    rgba(7,7,7,.97),
+    rgba(20,20,20,.94),
+    rgba(5,5,5,.97)
+  );
   border: 1px solid rgba(255,255,255,.2);
   border-radius: 18px;
   backdrop-filter: blur(22px);
-  box-shadow: 0 18px 55px #000b,inset 0 1px 0 #ffffff12;
+  box-shadow: 0 18px 55px #000b;
+  position: relative;
 }
 
 .nav-group {
   display: flex;
   align-items: center;
-  gap: clamp(14px,2vw,28px);
+  gap: clamp(12px, 2vw, 26px);
+  position: relative;
 }
 
-.nav-group.right { justify-content: flex-end; }
+.nav-group.right {
+  justify-content: flex-end;
+}
 
 .nav-item {
   border: 0;
   background: transparent;
-  color: #eee;
+  min-height: 55px;
+  padding: 0;
   display: flex;
   align-items: center;
   justify-content: center;
@@ -99,26 +124,9 @@ img { display: block; max-width: 100%; }
   transition: .3s;
 }
 
-.nav-home { width: 86px; height: 86px; }
-
-.brand-logo {
-  width: 86px;
-  height: 86px;
-  object-fit: contain;
-  filter: drop-shadow(0 0 13px #f0142455);
-  transition: .3s;
-}
-
-.nav-home:hover .brand-logo {
-  transform: scale(1.08);
-  filter: drop-shadow(0 0 20px #f01424aa);
-}
-
 .nav-image-button {
-  width: clamp(145px,14vw,205px);
-  height: 70px;
-  padding: 0;
-  position: relative;
+  width: clamp(125px, 14vw, 195px);
+  height: 66px;
 }
 
 .nav-image-button img {
@@ -133,35 +141,55 @@ img { display: block; max-width: 100%; }
 }
 
 .nav-image-button:hover img {
-  filter: brightness(1.2) drop-shadow(0 0 10px #ff102e) drop-shadow(0 0 22px #ed101b);
+  filter: brightness(1.2)
+    drop-shadow(0 0 10px #ff102e)
+    drop-shadow(0 0 22px #ed101b);
 }
 
-.nav-item.selected:after {
-  content: "";
-  position: absolute;
-  bottom: -5px;
-  left: 5%;
-  width: 90%;
-  height: 2px;
-  background: var(--red);
+.nav-home {
+  width: 86px;
+  height: 86px;
+}
+
+.brand-logo {
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+  filter: drop-shadow(0 0 13px #f0142455);
+  transition: .3s;
+}
+
+.nav-home:hover .brand-logo {
+  transform: scale(1.08);
+  filter: drop-shadow(0 0 20px #f01424aa);
 }
 
 .nav-cart-count {
   position: absolute;
-  right: 9%;
-  top: 8%;
-  min-width: 21px;
-  height: 21px;
+  right: 5%;
+  top: 2%;
+  min-width: 22px;
+  height: 22px;
   padding: 0 5px;
   border-radius: 50px;
   background: var(--red);
-  color: #fff;
+  color: white;
   display: grid;
   place-items: center;
   font-size: 10px;
   font-weight: 900;
   box-shadow: 0 0 12px #f01424aa;
 }
+
+.nav-item:focus-visible,
+button:focus-visible {
+  outline: 2px solid #ff2335;
+  outline-offset: 4px;
+}
+
+/* =========================
+   GENERAL BUTTONS
+========================= */
 
 .red-button {
   background: var(--red);
@@ -202,7 +230,10 @@ img { display: block; max-width: 100%; }
 .home-overlay {
   position: absolute;
   inset: 0;
-  background: linear-gradient(90deg,#0008,transparent 75%),linear-gradient(0deg,#0009,transparent 35%);
+  background:
+    linear-gradient(90deg, #0008, transparent 75%),
+    linear-gradient(0deg, #0009, transparent 35%);
+  pointer-events: none;
 }
 
 .home-content {
@@ -226,7 +257,7 @@ img { display: block; max-width: 100%; }
 }
 
 .home-copy h1 {
-  font: clamp(55px,7vw,105px)/.92 Anton,sans-serif;
+  font: clamp(55px, 7vw, 105px)/.92 Anton, sans-serif;
   letter-spacing: -1px;
 }
 
@@ -246,7 +277,7 @@ img { display: block; max-width: 100%; }
 .home-mascot {
   position: absolute;
   z-index: 3;
-  width: min(34vw,440px);
+  width: min(34vw, 440px);
   height: 82%;
   object-fit: contain;
   object-position: bottom;
@@ -254,7 +285,7 @@ img { display: block; max-width: 100%; }
   bottom: 0;
   filter: drop-shadow(0 0 20px #f0142433);
   animation: mascotEnter 1.1s both;
-  transition: opacity .55s,transform .65s;
+  transition: opacity .55s ease, transform .65s ease;
 }
 
 .home-mascot.is-switching {
@@ -273,7 +304,7 @@ img { display: block; max-width: 100%; }
   right: 4%;
   top: 29%;
   max-width: 225px;
-  background: #fff;
+  background: white;
   color: #111;
   border-radius: 17px 17px 17px 3px;
   padding: 16px;
@@ -285,8 +316,8 @@ img { display: block; max-width: 100%; }
 }
 
 @keyframes bubbleIn {
-  to { opacity: 1; transform: translateY(0); }
   from { opacity: 0; transform: translateY(12px); }
+  to { opacity: 1; transform: translateY(0); }
 }
 
 .home-footer {
@@ -313,7 +344,6 @@ img { display: block; max-width: 100%; }
   font-size: 10px;
   font-weight: 900;
   animation: pulse 1.8s infinite;
-  pointer-events: none;
 }
 
 @keyframes pulse {
@@ -350,8 +380,8 @@ img { display: block; max-width: 100%; }
 
 .rack-display {
   position: relative;
-  width: min(1160px,88vw);
-  height: min(70vh,650px);
+  width: min(1160px, 88vw);
+  height: min(70vh, 650px);
   margin: 0 auto;
   display: flex;
   justify-content: center;
@@ -374,17 +404,73 @@ img { display: block; max-width: 100%; }
 }
 
 .rack-slot .rack-shirt {
-  height: min(48vh,440px);
+  height: min(48vh, 440px);
   width: 128%;
   max-width: none;
   flex: none;
+}
+
+.rack-slot:before {
+  content: "";
+  position: absolute;
+  top: -64px;
+  left: 50%;
+  width: 2px;
+  height: 32px;
+  background: linear-gradient(#aaa, #555);
+}
+
+.rack-slot:after {
+  content: "";
+  position: absolute;
+  top: -34px;
+  left: 50%;
+  width: 58%;
+  height: 31px;
+  border: 2px solid #c7c7c7;
+  border-bottom: 0;
+  transform: translateX(-50%);
+  clip-path: polygon(0 0, 100% 0, 50% 100%);
+}
+
+.rack-shirt {
+  position: relative;
+  z-index: 2;
+  width: 128%;
+  height: min(48vh, 440px);
+  object-fit: contain;
+  object-position: top center;
+  cursor: pointer;
+  filter: drop-shadow(0 18px 15px #0008);
+  transform-origin: 50% 5%;
+  animation: shirtSwing 4.6s ease-in-out infinite;
+  transition: filter .4s;
+}
+
+.rack-slot:nth-child(2) .rack-shirt {
+  animation-delay: -1.4s;
+}
+
+.rack-slot:nth-child(3) .rack-shirt {
+  animation-delay: -2.7s;
+}
+
+.rack-slot:hover .rack-shirt {
+  filter: drop-shadow(0 0 22px #ffffff66);
+}
+
+@keyframes shirtSwing {
+  0%,100% { transform: rotate(-1.8deg) translateY(0); }
+  25% { transform: rotate(1.2deg) translateY(2px); }
+  50% { transform: rotate(2deg) translateY(4px); }
+  75% { transform: rotate(-1deg) translateY(2px); }
 }
 
 .rack-add-button {
   position: relative;
   z-index: 5;
   background: #080808ef;
-  color: #fff;
+  color: white;
   border: 1px solid #ffffff55;
   border-radius: 3px;
   padding: 10px 15px;
@@ -398,58 +484,6 @@ img { display: block; max-width: 100%; }
 .rack-add-button:hover {
   background: var(--red);
   border-color: var(--red);
-  transform: translateY(-2px);
-}
-
-.rack-slot:before {
-  content: "";
-  position: absolute;
-  top: -64px;
-  left: 50%;
-  width: 2px;
-  height: 32px;
-  background: linear-gradient(#aaa,#555);
-}
-
-.rack-slot:after {
-  content: "";
-  position: absolute;
-  top: -34px;
-  left: 50%;
-  width: 58%;
-  height: 31px;
-  border: 2px solid #c7c7c7;
-  border-bottom: 0;
-  transform: translateX(-50%);
-  clip-path: polygon(0 0,100% 0,50% 100%);
-}
-
-.rack-shirt {
-  position: relative;
-  z-index: 2;
-  width: 128%;
-  height: min(48vh,440px);
-  object-fit: contain;
-  object-position: top center;
-  cursor: pointer;
-  filter: drop-shadow(0 18px 15px #0008);
-  transform-origin: 50% 5%;
-  animation: shirtSwing 4.6s ease-in-out infinite;
-  transition: filter .4s;
-}
-
-.rack-slot:nth-child(2) .rack-shirt { animation-delay: -1.4s; }
-.rack-slot:nth-child(3) .rack-shirt { animation-delay: -2.7s; }
-
-.rack-slot:hover .rack-shirt {
-  filter: drop-shadow(0 0 22px #ffffff66);
-}
-
-@keyframes shirtSwing {
-  0%,100% { transform: rotate(-1.8deg) translateY(0); }
-  25% { transform: rotate(1.2deg) translateY(2px); }
-  50% { transform: rotate(2deg) translateY(4px); }
-  75% { transform: rotate(-1deg) translateY(2px); }
 }
 
 .text-link,
@@ -464,7 +498,9 @@ img { display: block; max-width: 100%; }
 }
 
 .text-link:hover,
-.continue-shopping:hover { color: var(--red); }
+.continue-shopping:hover {
+  color: var(--red);
+}
 
 /* =========================
    PRODUCT DETAILS
@@ -496,7 +532,7 @@ img { display: block; max-width: 100%; }
 }
 
 .product-info h1 {
-  font: clamp(30px,3.5vw,49px)/1.05 Anton,sans-serif;
+  font: clamp(30px, 3.5vw, 49px)/1.05 Anton, sans-serif;
   margin-bottom: 14px;
 }
 
@@ -551,7 +587,7 @@ img { display: block; max-width: 100%; }
 }
 
 .product-viewer {
-  height: min(80vh,690px);
+  height: min(80vh, 690px);
   display: flex;
   flex-direction: column;
   align-items: center;
@@ -582,7 +618,7 @@ img { display: block; max-width: 100%; }
   left: 50%;
   width: 2px;
   height: 28px;
-  background: linear-gradient(#bbb,#555);
+  background: linear-gradient(#bbb, #555);
 }
 
 .product-image-wrap:after {
@@ -595,7 +631,7 @@ img { display: block; max-width: 100%; }
   border: 2px solid #c9c9c9;
   border-bottom: 0;
   transform: translateX(-50%);
-  clip-path: polygon(0 0,100% 0,50% 100%);
+  clip-path: polygon(0 0, 100% 0, 50% 100%);
 }
 
 .product-image {
@@ -606,9 +642,9 @@ img { display: block; max-width: 100%; }
   height: 100%;
   max-height: 590px;
   object-fit: contain;
-  object-position: center;
+  object-position: center center;
   filter: drop-shadow(0 20px 20px #0008);
-  transition: opacity .2s,transform .3s;
+  transition: opacity .2s, transform .3s;
 }
 
 .viewer-controls {
@@ -635,10 +671,12 @@ img { display: block; max-width: 100%; }
 }
 
 .viewer-button.active,
-.viewer-button:hover { background: var(--red); }
+.viewer-button:hover {
+  background: var(--red);
+}
 
 /* =========================
-   CART PAGE
+   CART
 ========================= */
 
 #cart {
@@ -665,52 +703,34 @@ img { display: block; max-width: 100%; }
   overflow: visible;
 }
 
-/* STACKED SHIRTS - ONE IN FRONT OF ANOTHER */
-
 .cart-rack-shirts {
   position: relative;
   z-index: 2;
   width: 100%;
-  min-height: 360px;
   display: flex;
+  align-items: flex-start;
   justify-content: center;
-  align-items: center;
+  gap: clamp(2px, 1.1vw, 15px);
+  flex-wrap: nowrap;
 }
 
 .cart-rack-shirts img {
-  position: absolute;
-  left: 50%;
-  top: 0;
-  width: min(75%,230px);
+  width: calc(100% / var(--shirt-count, 1));
+  max-width: 185px;
+  min-width: 0;
   height: 340px;
   object-fit: contain;
-  object-position: center top;
+  object-position: top center;
   filter: drop-shadow(0 15px 15px #0008);
-  animation: hang 4s ease-in-out infinite;
-  transform-origin: center top;
+  animation: shirtSwing 4s ease-in-out infinite;
 }
 
-/* Slightly offset layers make a visible stack */
-.cart-rack-shirts img:nth-child(1) {
-  transform: translateX(-50%) translateY(0) rotate(-5deg);
-  z-index: 1;
-}
-.cart-rack-shirts img:nth-child(2) {
-  transform: translateX(-50%) translateY(5px) rotate(4deg);
-  z-index: 2;
-}
-.cart-rack-shirts img:nth-child(3) {
-  transform: translateX(-50%) translateY(10px) rotate(-2deg);
-  z-index: 3;
-}
-.cart-rack-shirts img:nth-child(4) {
-  transform: translateX(-50%) translateY(15px) rotate(2deg);
-  z-index: 4;
+.cart-rack-shirts img:nth-child(even) {
+  animation-delay: -1.2s;
 }
 
-@keyframes hang {
-  0%,100% { margin-top: 0; }
-  50% { margin-top: 4px; }
+.cart-rack-shirts img:nth-child(3n) {
+  animation-delay: -2s;
 }
 
 .cart-rack-area:before {
@@ -720,7 +740,7 @@ img { display: block; max-width: 100%; }
   left: 50%;
   width: 2px;
   height: 30px;
-  background: linear-gradient(#bbb,#555);
+  background: linear-gradient(#bbb, #555);
 }
 
 .cart-rack-area:after {
@@ -733,13 +753,28 @@ img { display: block; max-width: 100%; }
   border: 2px solid #c9c9c9;
   border-bottom: 0;
   transform: translateX(-50%);
-  clip-path: polygon(0 0,100% 0,50% 100%);
+  clip-path: polygon(0 0, 100% 0, 50% 100%);
 }
 
-.cart-content { padding: 10px 2%; }
-.cart-kicker { color: var(--red); font-size: 11px; font-weight: 900; letter-spacing: 2px; }
-.cart-title { font: clamp(48px,5vw,72px) Anton,sans-serif; margin: 7px 0 25px; }
-.cart-title span { color: var(--red); }
+.cart-content {
+  padding: 10px 2%;
+}
+
+.cart-kicker {
+  color: var(--red);
+  font-size: 11px;
+  font-weight: 900;
+  letter-spacing: 2px;
+}
+
+.cart-title {
+  font: clamp(48px, 5vw, 72px) Anton, sans-serif;
+  margin: 7px 0 25px;
+}
+
+.cart-title span {
+  color: var(--red);
+}
 
 .cart-item {
   display: grid;
@@ -771,7 +806,7 @@ img { display: block; max-width: 100%; }
 }
 
 .cart-item-info h3 {
-  font: 21px Anton,sans-serif;
+  font: 21px Anton, sans-serif;
   margin-bottom: 6px;
 }
 
@@ -781,7 +816,9 @@ img { display: block; max-width: 100%; }
   margin-bottom: 8px;
 }
 
-.cart-item-info strong { font-size: 18px; }
+.cart-item-info strong {
+  font-size: 18px;
+}
 
 .quantity-control {
   display: flex;
@@ -813,10 +850,12 @@ img { display: block; max-width: 100%; }
   padding: 8px;
 }
 
-.remove-button:hover { color: var(--red); }
+.remove-button:hover {
+  color: var(--red);
+}
 
 .order-summary {
-  width: min(100%,500px);
+  width: min(100%, 500px);
   margin-left: auto;
   padding: 22px;
   border: 1px solid #ffffff44;
@@ -825,7 +864,7 @@ img { display: block; max-width: 100%; }
 }
 
 .order-summary h2 {
-  font: 24px Anton,sans-serif;
+  font: 24px Anton, sans-serif;
   margin-bottom: 15px;
 }
 
@@ -846,7 +885,10 @@ img { display: block; max-width: 100%; }
   color: white;
 }
 
-.checkout-button { width: 100%; margin-top: 18px; }
+.checkout-button {
+  width: 100%;
+  margin-top: 18px;
+}
 
 .empty-cart {
   text-align: center;
@@ -857,7 +899,7 @@ img { display: block; max-width: 100%; }
 }
 
 .empty-cart h2 {
-  font: 30px Anton,sans-serif;
+  font: 30px Anton, sans-serif;
   margin-bottom: 10px;
 }
 
@@ -867,8 +909,22 @@ img { display: block; max-width: 100%; }
   margin-bottom: 18px;
 }
 
+/* Shirt flying animation */
+
+.flying-shirt {
+  position: fixed !important;
+  z-index: 3000 !important;
+  pointer-events: none !important;
+  width: clamp(90px, 14vw, 190px) !important;
+  height: auto !important;
+  max-width: none !important;
+  object-fit: contain !important;
+  filter: drop-shadow(0 12px 15px #000b) !important;
+  will-change: transform, opacity;
+}
+
 /* =========================
-   ABOUT / THANK YOU
+   ABOUT
 ========================= */
 
 #about {
@@ -885,11 +941,13 @@ img { display: block; max-width: 100%; }
 }
 
 .about-box h1 {
-  font: clamp(48px,7vw,80px)/1 Anton,sans-serif;
+  font: clamp(48px, 7vw, 80px)/1 Anton, sans-serif;
   margin-bottom: 22px;
 }
 
-.about-box h1 span { color: var(--red); }
+.about-box h1 span {
+  color: var(--red);
+}
 
 .about-box p {
   color: #ddd;
@@ -898,298 +956,766 @@ img { display: block; max-width: 100%; }
   margin-bottom: 14px;
 }
 
+/* =========================
+   THANK YOU
+========================= */
+
 #thankyou {
   min-height: 100vh;
+  width: 100%;
   background: #050505 url("assets/thankyou-background.png") center/cover no-repeat;
   display: none;
   align-items: center;
   justify-content: center;
-  text-align: center;
 }
 
-#thankyou.active { display: flex; }
-.thankyou-overlay { position: absolute; inset: 0; pointer-events: none; }
-.thankyou-message { display: none !important; }
-
-/* =========================
-   PACKING ANIMATION
-========================= */
-
-#packingAnimation {
-  position: fixed;
-  inset: 0;
-  z-index: 5000;
-  pointer-events: none;
-  display: none;
-  overflow: hidden;
+#thankyou.active {
+  display: flex;
 }
 
-#packingAnimation.active { display: block; }
-
-.animation-image {
-  position: fixed;
-  left: 50%;
-  top: 50%;
-  object-fit: contain;
-  max-width: none;
-  pointer-events: none;
-  filter: drop-shadow(0 20px 25px #000b);
-  transform: translate(-50%,-50%);
-  will-change: translate,rotate,scale,opacity;
+.thankyou-overlay,
+.thankyou-message {
+  display: none !important;
 }
 
-.animation-flash {
-  position: fixed;
-  left: 50%;
-  top: 50%;
-  width: 300px;
-  height: 300px;
-  transform: translate(-50%,-50%);
-  background: radial-gradient(circle,#f0142433,transparent 70%);
-  opacity: 0;
-  pointer-events: none;
-}
+/* =================================================
+   TABLET
+================================================= */
 
-.animation-flash.show {
-  animation: flashPulse .55s ease;
-}
-
-@keyframes flashPulse {
-  0% { opacity: 0; transform: translate(-50%,-50%) scale(.4); }
-  50% { opacity: 1; transform: translate(-50%,-50%) scale(1.3); }
-  100% { opacity: 0; transform: translate(-50%,-50%) scale(1.8); }
-}
-
-/* =========================
-   RESPONSIVE
-========================= */
-
-@media(max-width:850px) {
-  .home-copy { width: 50%; }
-  .home-mascot { width: 43vw; right: 1%; }
-  .welcome-bubble { right: 2%; top: 24%; max-width: 175px; }
-  .product-layout { grid-template-columns: 42% 58%; padding-left: 2%; padding-right: 2%; }
-  .cart-layout { grid-template-columns: 35% 65%; }
-  .cart-item { grid-template-columns: 85px 1fr auto; gap: 9px; }
-  .cart-item-image { width: 85px; height: 105px; }
-  .remove-button { grid-column: 3; }
-}
-
-@media(max-width:650px) {
-  .nav-wrap { top: 9px; width: 98%; }
-
-  .navbar {
-    min-height: 68px;
-    grid-template-columns: 1fr auto 1fr;
-    padding: 4px 8px;
-    border-radius: 14px;
-    gap: 4px;
+@media (max-width: 900px) {
+  .nav-wrap {
+    width: 97%;
   }
 
-  .nav-group { gap: 3px; }
-  .nav-home { width: 56px; height: 56px; }
-  .brand-logo { width: 56px; height: 56px; }
+  .navbar {
+    min-height: 76px;
+    padding: 6px 16px;
+  }
 
   .nav-image-button {
-    width: clamp(76px,24vw,125px);
-    height: 48px;
+    width: clamp(95px, 13vw, 140px);
+    height: 55px;
+  }
+
+  .nav-home {
+    width: 70px;
+    height: 70px;
+  }
+
+  .home-copy {
+    width: 50%;
+  }
+
+  .home-mascot {
+    width: 43vw;
+    right: 1%;
+  }
+
+  .welcome-bubble {
+    right: 2%;
+    top: 24%;
+    max-width: 175px;
+  }
+
+  .product-layout {
+    grid-template-columns: 40% 60%;
+    padding-left: 3%;
+    padding-right: 3%;
+  }
+
+  .product-viewer {
+    transform: none;
+  }
+
+  .cart-layout {
+    grid-template-columns: 35% 65%;
+  }
+
+  .cart-item {
+    grid-template-columns: 85px 1fr auto;
+    gap: 9px;
+  }
+
+  .cart-item-image {
+    width: 85px;
+    height: 105px;
+  }
+
+  .remove-button {
+    grid-column: 3;
+  }
+}
+
+/* =================================================
+   MOBILE — MAIN RESPONSIVE LAYOUT
+================================================= */
+
+@media (max-width: 650px) {
+
+  body {
+    overflow-x: hidden;
+  }
+
+  .nav-wrap {
+    top: max(7px, env(safe-area-inset-top));
+    width: calc(100% - 16px);
+  }
+
+  .navbar {
+    min-height: 57px;
+    grid-template-columns: 1fr auto 1fr;
+    padding: 3px 7px;
+    gap: 3px;
+    border-radius: 13px;
+  }
+
+  .nav-group {
+    gap: 2px;
+  }
+
+  .nav-group.right {
+    gap: 2px;
+  }
+
+  .nav-image-button {
+    width: clamp(49px, 16vw, 68px);
+    height: 40px;
+    min-height: 40px;
+  }
+
+  .nav-home {
+    width: 49px;
+    height: 49px;
+    min-height: 49px;
   }
 
   .nav-cart-count {
-    right: 0;
-    top: 0;
+    right: -1px;
+    top: -1px;
     min-width: 16px;
     height: 16px;
     font-size: 8px;
   }
 
-  .home-content {
-    align-items: flex-start;
-    padding: 135px 6% 100px;
+  /* HOME MOBILE */
+
+  #home {
+    background-image: url("assets/home-background-mobile.png");
+    background-position: center top;
+    background-size: cover;
+    min-height: 100svh;
   }
 
-  .home-copy { width: 100%; z-index: 4; }
-  .home-copy h1 { font-size: clamp(52px,13vw,78px); }
-  .home-copy p { font-size: 11px; max-width: 260px; }
+  .home-overlay {
+    background:
+      linear-gradient(180deg, rgba(0,0,0,.12), transparent 38%),
+      linear-gradient(0deg, rgba(0,0,0,.35), transparent 45%);
+  }
+
+  .home-content {
+    min-height: 100svh;
+    height: 100svh;
+    padding: 105px 6% 100px;
+    align-items: flex-start;
+  }
+
+  .home-copy {
+    width: 100%;
+    max-width: 100%;
+    position: relative;
+    z-index: 5;
+  }
+
+  .home-copy .eyebrow {
+    font-size: 8px;
+    letter-spacing: 1.6px;
+    margin-bottom: 12px;
+  }
+
+  .home-copy h1 {
+    font-size: clamp(42px, 11.5vw, 61px);
+    line-height: .94;
+    letter-spacing: -1px;
+  }
+
+  .home-copy p {
+    font-size: 10px;
+    line-height: 1.6;
+    margin-top: 12px;
+    max-width: 225px;
+  }
 
   .home-mascot {
-    width: 70vw;
-    height: 52%;
-    right: -5%;
-    bottom: 34px;
+    width: 76vw;
+    max-width: 360px;
+    height: 48%;
+    right: 2%;
+    bottom: 65px;
+    object-position: bottom center;
   }
 
   .welcome-bubble {
     top: auto;
-    bottom: 26%;
+    bottom: 28%;
     right: 3%;
-    max-width: 160px;
-    font-size: 9px;
-    padding: 12px;
+    max-width: 145px;
+    padding: 10px 12px;
+    font-size: 8px;
+    line-height: 1.5;
+    border-radius: 12px 12px 12px 3px;
   }
 
   .home-footer {
-    bottom: 12px;
-    left: 4%;
-    right: 4%;
+    bottom: max(12px, env(safe-area-inset-bottom));
+    left: 5%;
+    right: 5%;
+    padding-top: 9px;
     font-size: 7px;
-    letter-spacing: .7px;
+    letter-spacing: .8px;
   }
 
-  .home-footer span:nth-child(2) { display: none; }
-  .scroll-prompt { font-size: 7px; letter-spacing: 1px; }
+  .home-footer span:nth-child(2) {
+    display: none;
+  }
 
-  .collection-inner { padding: 115px 5% 28px; }
+  .scroll-prompt {
+    font-size: 7px;
+    letter-spacing: .8px;
+  }
+
+  /* COLLECTION MOBILE */
+
+  #collection {
+    background-image: url("assets/collection-background-mobile.png");
+    background-position: center center;
+    background-size: cover;
+    min-height: 100svh;
+  }
+
+  .collection-inner {
+    min-height: 100svh;
+    height: 100svh;
+    padding: 91px 5% 22px;
+  }
 
   .collection-top,
   .collection-bottom {
-    font-size: 8px;
+    font-size: 7px;
     letter-spacing: .7px;
+    gap: 8px;
   }
 
   .rack-display {
     width: 100%;
-    height: 52vh;
-    padding-top: 54px;
+    height: 57vh;
+    max-height: 520px;
+    min-height: 340px;
+    padding-top: 52px;
     gap: 0;
+    align-items: flex-start;
   }
 
   .rack-slot {
-    width: 33%;
-    height: calc(100% - 54px);
+    width: 33.333%;
+    height: calc(100% - 52px);
+    gap: 8px;
+    overflow: visible;
   }
 
-  .rack-slot .rack-shirt,
+  .rack-slot:before {
+    top: -51px;
+    height: 24px;
+  }
+
+  .rack-slot:after {
+    top: -28px;
+    width: 62%;
+    height: 24px;
+  }
+
+  .rack-slot .rack-shirt {
+    width: 100%;
+    height: min(35vh, 300px);
+    max-height: 300px;
+    object-fit: contain;
+    object-position: top center;
+  }
+
+  .rack-add-button {
+    padding: 8px 5px;
+    font-size: 7px;
+    letter-spacing: .2px;
+    white-space: normal;
+    width: 95%;
+    min-height: 30px;
+  }
+
   .rack-shirt {
-    width: 145%;
-    height: min(37vh,300px);
+    animation-duration: 5.5s;
   }
 
-  .rack-add-button { padding: 8px 6px; font-size: 7px; }
+  .collection-bottom {
+    margin-top: auto;
+  }
+
+  .text-link {
+    font-size: 8px;
+  }
+
+  /* PRODUCT MOBILE */
+
+  #product {
+    background-image: url("assets/product-background-mobile.png");
+    background-position: center top;
+    background-size: cover;
+    min-height: 100svh;
+  }
 
   .product-layout {
+    min-height: 100svh;
     display: flex;
     flex-direction: column;
-    padding: 105px 6% 30px;
-    gap: 8px;
+    align-items: stretch;
+    gap: 0;
+    padding: 86px 5% 28px;
   }
 
   .product-viewer {
     order: 0;
     width: 100%;
-    height: 390px;
+    height: 43svh;
+    min-height: 280px;
+    max-height: 410px;
+    padding: 0;
+    margin: 0 auto 10px;
     transform: none;
-    padding: 0 0 8px;
+    justify-content: space-between;
   }
 
-  .product-image-wrap { height: 320px; padding: 30px 0 0; }
-  .product-image { width: 100%; max-height: 310px; }
-  .product-info { order: 1; width: 100%; padding: 15px; background: rgba(0,0,0,.34); }
-  .product-info h1 { font-size: 37px; }
-  .viewer-button { padding: 12px 18px; font-size: 9px; }
+  .product-image-wrap {
+    width: 100%;
+    height: calc(100% - 48px);
+    min-height: 0;
+    padding: 35px 0 0;
+    align-items: flex-start;
+    justify-content: center;
+  }
+
+  .product-image-wrap:before {
+    top: 0;
+    height: 24px;
+  }
+
+  .product-image-wrap:after {
+    top: 23px;
+    width: 48%;
+    height: 27px;
+  }
+
+  .product-image {
+    width: 72%;
+    max-width: 280px;
+    height: 100%;
+    max-height: 300px;
+    object-fit: contain;
+    object-position: top center;
+  }
+
+  .viewer-controls {
+    margin: 5px auto 0;
+  }
+
+  .viewer-button {
+    padding: 10px 19px;
+    font-size: 9px;
+  }
+
+  .product-info {
+    order: 1;
+    width: 100%;
+    max-width: 100%;
+    padding: 16px 15px;
+    background: rgba(0,0,0,.78);
+    backdrop-filter: blur(8px);
+    border: 1px solid #ffffff25;
+    border-radius: 12px;
+  }
+
+  .product-info .eyebrow {
+    font-size: 8px;
+    letter-spacing: 1.7px;
+    margin-bottom: 9px;
+  }
+
+  .product-info h1 {
+    font-size: clamp(30px, 8vw, 39px);
+    margin-bottom: 8px;
+  }
+
+  .product-price {
+    font-size: 22px;
+    margin-bottom: 9px;
+  }
+
+  .product-description {
+    font-size: 10px;
+    line-height: 1.65;
+    margin-bottom: 12px;
+  }
+
+  .detail-line {
+    padding: 9px 0;
+    font-size: 9px;
+  }
+
+  .size-options {
+    gap: 8px;
+    margin: 11px 0 15px;
+  }
+
+  .size-button {
+    width: 42px;
+    height: 39px;
+    font-size: 11px;
+  }
+
+  .add-button {
+    padding: 15px 8px;
+    font-size: 10px;
+  }
+
+  /* CART MOBILE */
+
+  #cart {
+    background-image: url("assets/cart-background-mobile.png");
+    background-position: center top;
+    background-size: cover;
+    min-height: 100svh;
+  }
 
   .cart-layout {
+    min-height: 100svh;
     display: flex;
     flex-direction: column;
-    padding: 105px 5% 30px;
+    align-items: stretch;
     gap: 0;
+    padding: 88px 5% 30px;
   }
 
   .cart-rack-area {
     width: 100%;
-    min-height: 250px;
-    padding-top: 55px;
+    min-height: 230px;
+    height: 29svh;
+    max-height: 280px;
+    padding: 42px 8px 5px;
+    justify-content: center;
+    align-items: flex-start;
+    overflow: visible;
   }
 
-  .cart-rack-shirts { min-height: 200px; }
+  .cart-rack-area:before {
+    top: 0;
+    height: 22px;
+  }
+
+  .cart-rack-area:after {
+    top: 21px;
+    width: 48%;
+    height: 25px;
+  }
+
+  .cart-rack-shirts {
+    width: 100%;
+    gap: 0;
+    justify-content: center;
+    align-items: flex-start;
+  }
 
   .cart-rack-shirts img {
+    width: calc(100% / var(--shirt-count, 1));
+    max-width: 31%;
+    min-width: 0;
     height: 190px;
-    width: min(75%,180px);
+    object-fit: contain;
+    object-position: top center;
   }
 
-  .cart-content { width: 100%; }
-  .cart-title { font-size: 50px; margin-bottom: 16px; }
+  .cart-content {
+    width: 100%;
+    padding: 5px 0;
+  }
+
+  .cart-kicker {
+    font-size: 9px;
+  }
+
+  .cart-title {
+    font-size: 45px;
+    margin: 4px 0 13px;
+  }
 
   .cart-item {
-    grid-template-columns: 75px 1fr auto;
-    padding: 8px;
+    grid-template-columns: 68px minmax(0, 1fr) auto;
     gap: 8px;
+    padding: 8px;
+    border-radius: 11px;
+    margin-bottom: 13px;
   }
 
-  .cart-item-image { width: 75px; height: 95px; }
-  .cart-item-image img { height: 88px; }
-  .cart-item-info h3 { font-size: 16px; }
-  .cart-item-info p { font-size: 9px; }
-  .cart-item-info strong { font-size: 15px; }
+  .cart-item-image {
+    width: 68px;
+    height: 83px;
+  }
+
+  .cart-item-image img {
+    height: 77px;
+  }
+
+  .cart-item-info {
+    min-width: 0;
+  }
+
+  .cart-item-info h3 {
+    font-size: 15px;
+  }
+
+  .cart-item-info p {
+    font-size: 8px;
+    margin-bottom: 5px;
+  }
+
+  .cart-item-info strong {
+    font-size: 14px;
+  }
 
   .quantity-control {
     grid-column: 2;
+    grid-row: 2;
     width: max-content;
   }
 
-  .quantity-control button { padding: 5px 9px; }
+  .quantity-control button {
+    padding: 4px 9px;
+    font-size: 15px;
+  }
+
+  .quantity-control span {
+    font-size: 10px;
+  }
 
   .remove-button {
     grid-column: 3;
     grid-row: 1;
+    font-size: 20px;
   }
 
-  .order-summary { padding: 17px; }
-  .about-box { padding: 24px; }
+  .order-summary {
+    width: 100%;
+    margin: 0;
+    padding: 15px;
+    border-radius: 12px;
+  }
+
+  .order-summary h2 {
+    font-size: 21px;
+  }
+
+  .summary-line {
+    font-size: 11px;
+    margin: 10px 0;
+  }
+
+  .summary-total {
+    font-size: 18px;
+  }
+
+  .checkout-button {
+    padding: 15px 8px;
+    font-size: 9px;
+  }
+
+  .empty-cart {
+    padding: 22px 13px;
+  }
+
+  .empty-cart h2 {
+    font-size: 25px;
+  }
+
+  .empty-cart p {
+    font-size: 10px;
+  }
+
+  .continue-shopping {
+    font-size: 9px;
+    margin-top: 14px;
+  }
+
+  /* ABOUT MOBILE */
+
+  #about {
+    background-image: url("assets/home-background-mobile.png");
+    background-position: center top;
+    background-size: cover;
+    min-height: 100svh;
+    padding: 105px 5% 35px;
+  }
+
+  .about-box {
+    width: 100%;
+    padding: 23px 19px;
+    background: rgba(0,0,0,.82);
+    border-radius: 12px;
+  }
+
+  .about-box .eyebrow {
+    font-size: 8px;
+    letter-spacing: 1.5px;
+    margin-bottom: 13px;
+  }
+
+  .about-box h1 {
+    font-size: clamp(39px, 10vw, 55px);
+    margin-bottom: 17px;
+  }
+
+  .about-box p {
+    font-size: 11px;
+    line-height: 1.8;
+    margin-bottom: 12px;
+  }
+
+  .about-box .red-button {
+    width: 100%;
+    padding: 14px 8px;
+    font-size: 10px;
+  }
+
+  /* THANK YOU MOBILE */
+
+  #thankyou {
+    background-image: url("assets/thankyou-background-mobile.png");
+    background-position: center center;
+    background-size: cover;
+    min-height: 100svh;
+  }
 }
 
-@media(prefers-reduced-motion:reduce) {
-  html { scroll-behavior: auto; }
+/* SMALL PHONES */
+
+@media (max-width: 380px) {
+  .nav-image-button {
+    width: 47px;
+    height: 37px;
+  }
+
+  .nav-home {
+    width: 44px;
+    height: 44px;
+  }
+
+  .home-copy h1 {
+    font-size: 42px;
+  }
+
+  .rack-add-button {
+    font-size: 6px;
+  }
+
+  .viewer-button {
+    padding: 9px 15px;
+  }
+
+  .cart-item {
+    grid-template-columns: 60px minmax(0, 1fr) auto;
+  }
+
+  .cart-item-image {
+    width: 60px;
+    height: 76px;
+  }
+}
+
+/* REDUCED MOTION ACCESSIBILITY */
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: .01ms !important;
+    animation-iteration-count: 1 !important;
+    scroll-behavior: auto !important;
+  }
 }
 </style>
 </head>
 
 <body>
 
-<!-- NAVIGATION -->
+<!-- =========================
+     NAVIGATION
+========================= -->
 
 <div class="nav-wrap" id="mainNav">
-  <nav class="navbar" aria-label="Main navigation">
+  <nav class="navbar">
 
     <div class="nav-group">
       <button class="nav-item nav-image-button"
-        onclick="showPage('collection')" aria-label="Collection">
+        onclick="showPage('collection')"
+        aria-label="Open collection">
         <img src="assets/collection-button.png" alt="Collection">
       </button>
     </div>
 
     <button class="nav-item nav-home"
-      onclick="showPage('home')" aria-label="DRIPPINN home">
-      <img class="brand-logo" src="assets/mascot-menu.png" alt="DRIPPINN mascot logo">
+      onclick="showPage('home')"
+      aria-label="DRIPPINN home">
+      <img class="brand-logo"
+        src="assets/mascot-menu.png"
+        alt="DRIPPINN mascot logo">
     </button>
 
     <div class="nav-group right">
+
       <button class="nav-item nav-image-button"
-        onclick="showPage('about')" aria-label="About us">
+        onclick="showPage('about')"
+        aria-label="About us">
         <img src="assets/about-button.png" alt="About Us">
       </button>
 
-      <button class="nav-item nav-image-button nav-cart-button"
-        onclick="showPage('cart')" aria-label="Cart">
+      <button class="nav-item nav-image-button"
+        onclick="showPage('cart')"
+        aria-label="Open cart">
         <img src="assets/cart-button.png" alt="Cart">
         <span class="nav-cart-count" id="navCartCount">0</span>
       </button>
-    </div>
 
+    </div>
   </nav>
 </div>
 
-<!-- HOMEPAGE -->
+<!-- =========================
+     HOME
+========================= -->
 
 <section class="page active" id="home">
+
   <div class="home-overlay"></div>
 
   <div class="home-content">
+
     <div class="home-copy">
       <div class="eyebrow">WELCOME TO THE WORLD OF DRIPPINN</div>
-      <h1>WEAR YOUR <span>CONFIDENCE.</span></h1>
-      <p>Not just clothing. It's your attitude. Discover the latest DRIPPINN collection.</p>
+
+      <h1>
+        WEAR YOUR
+        <span>CONFIDENCE.</span>
+      </h1>
+
+      <p>
+        Not just clothing. It's your attitude.
+        Discover the latest DRIPPINN collection.
+      </p>
     </div>
 
     <div class="welcome-bubble">
@@ -1197,9 +1723,12 @@ img { display: block; max-width: 100%; }
       Let's check out our latest collection!
     </div>
 
-    <img src="assets/mascot-welcome.png"
-      class="home-mascot" id="homeMascot"
+    <img
+      src="assets/mascot-welcome.png"
+      class="home-mascot"
+      id="homeMascot"
       alt="DRIPPINN welcome mascot">
+
   </div>
 
   <div class="home-footer">
@@ -1207,11 +1736,15 @@ img { display: block; max-width: 100%; }
     <span>EST. DRIPPINN</span>
     <span class="scroll-prompt">SCROLL TO EXPLORE ↓</span>
   </div>
+
 </section>
 
-<!-- COLLECTION -->
+<!-- =========================
+     COLLECTION
+========================= -->
 
 <section class="page" id="collection">
+
   <div class="collection-inner">
 
     <div class="collection-top">
@@ -1222,33 +1755,49 @@ img { display: block; max-width: 100%; }
     <div class="rack-display">
 
       <div class="rack-slot">
-        <img src="assets/octopus-front.png"
-          class="rack-shirt" alt="T-shirt front"
+        <img
+          src="assets/octopus-front.png"
+          class="rack-shirt"
+          alt="T-shirt front"
           onclick="openProduct()">
+
         <button class="rack-add-button"
-          onclick="addFromRack(event,this)">ADD TO CART +</button>
+          onclick="addFromRack(event,this)">
+          ADD TO CART +
+        </button>
       </div>
 
       <div class="rack-slot">
-        <img src="assets/octopus-back.png"
-          class="rack-shirt" alt="T-shirt back"
+        <img
+          src="assets/octopus-back.png"
+          class="rack-shirt"
+          alt="T-shirt back"
           onclick="openProduct()">
+
         <button class="rack-add-button"
-          onclick="addFromRack(event,this)">ADD TO CART +</button>
+          onclick="addFromRack(event,this)">
+          ADD TO CART +
+        </button>
       </div>
 
       <div class="rack-slot">
-        <img src="assets/octopus-front.png"
-          class="rack-shirt" alt="T-shirt front"
+        <img
+          src="assets/octopus-front.png"
+          class="rack-shirt"
+          alt="T-shirt front"
           onclick="openProduct()">
+
         <button class="rack-add-button"
-          onclick="addFromRack(event,this)">ADD TO CART +</button>
+          onclick="addFromRack(event,this)">
+          ADD TO CART +
+        </button>
       </div>
 
     </div>
 
     <div class="collection-bottom">
       <span>01 PRODUCT AVAILABLE</span>
+
       <button class="text-link" onclick="openProduct()">
         DISCOVER THIS PIECE ↗
       </button>
@@ -1257,20 +1806,25 @@ img { display: block; max-width: 100%; }
   </div>
 </section>
 
-<!-- PRODUCT DETAILS -->
+<!-- =========================
+     PRODUCT
+========================= -->
 
 <section class="page" id="product">
+
   <div class="product-layout">
 
     <div class="product-info">
+
       <div class="eyebrow">DRIPPINN / DROP 001</div>
 
       <h1>THE OCTOPUS TEE</h1>
+
       <div class="product-price">₹1,299</div>
 
       <p class="product-description">
-        Premium oversized white T-shirt featuring a blue chest graphic
-        and detailed octopus back artwork.
+        Premium oversized white T-shirt featuring a blue chest
+        graphic and detailed octopus back artwork.
       </p>
 
       <div class="detail-line">
@@ -1289,10 +1843,17 @@ img { display: block; max-width: 100%; }
       </div>
 
       <div class="size-options">
-        <button class="size-button" onclick="selectSize(this,'S')">S</button>
-        <button class="size-button active" onclick="selectSize(this,'M')">M</button>
-        <button class="size-button" onclick="selectSize(this,'L')">L</button>
-        <button class="size-button" onclick="selectSize(this,'XL')">XL</button>
+        <button class="size-button"
+          onclick="selectSize(this,'S')">S</button>
+
+        <button class="size-button active"
+          onclick="selectSize(this,'M')">M</button>
+
+        <button class="size-button"
+          onclick="selectSize(this,'L')">L</button>
+
+        <button class="size-button"
+          onclick="selectSize(this,'XL')">XL</button>
       </div>
 
       <button class="red-button add-button" onclick="addToCart()">
@@ -1302,45 +1863,69 @@ img { display: block; max-width: 100%; }
       <p style="font-size:9px;letter-spacing:2px;color:#aaa;margin-top:16px">
         PREMIUM STREETWEAR / DRIPPINN®
       </p>
+
     </div>
 
     <div class="product-viewer">
+
       <div class="product-image-wrap">
-        <img src="assets/octopus-front.png"
-          class="product-image" id="productImage"
+        <img
+          src="assets/octopus-front.png"
+          class="product-image"
+          id="productImage"
           alt="Octopus T-shirt">
       </div>
 
       <div class="viewer-controls">
+
         <button class="viewer-button active"
-          onclick="changeView('front',this)">FRONT</button>
+          onclick="changeView('front',this)">
+          FRONT
+        </button>
+
         <button class="viewer-button"
-          onclick="changeView('back',this)">BACK</button>
+          onclick="changeView('back',this)">
+          BACK
+        </button>
+
         <button class="viewer-button"
-          onclick="changeView('model',this)">MODEL</button>
+          onclick="changeView('model',this)">
+          MODEL
+        </button>
+
       </div>
     </div>
 
   </div>
 </section>
 
-<!-- CART -->
+<!-- =========================
+     CART
+========================= -->
 
 <section class="page" id="cart">
+
   <div class="cart-layout">
 
     <div class="cart-rack-area">
-      <div class="cart-rack-shirts" id="cartRackShirts"
-        aria-label="Stacked T-shirts"></div>
+      <div class="cart-rack-shirts"
+        id="cartRackShirts"
+        aria-label="T-shirts hanging on cart rack">
+      </div>
     </div>
 
     <div class="cart-content">
+
       <div class="cart-kicker">YOUR CART</div>
-      <h1 class="cart-title">CART <span id="cartHeadingCount">(0)</span></h1>
+
+      <h1 class="cart-title">
+        CART <span id="cartHeadingCount">(0)</span>
+      </h1>
 
       <div id="cartItems"></div>
 
       <div class="order-summary" id="orderSummary" style="display:none">
+
         <h2>ORDER SUMMARY</h2>
 
         <div class="summary-line">
@@ -1358,30 +1943,40 @@ img { display: block; max-width: 100%; }
           <span id="total">₹0</span>
         </div>
 
-        <button class="red-button checkout-button" onclick="showThankYou()">
+        <button class="red-button checkout-button"
+          onclick="showThankYou()">
           PROCEED TO CHECKOUT →
         </button>
 
         <p style="color:#aaa;font-size:9px;margin-top:12px;text-align:center">
           DEMO ONLY — PAYMENT WILL BE ADDED IN THE FINAL STAGE.
         </p>
+
       </div>
 
-      <button class="continue-shopping" onclick="showPage('collection')">
+      <button class="continue-shopping"
+        onclick="showPage('collection')">
         ← CONTINUE SHOPPING
       </button>
-    </div>
 
+    </div>
   </div>
 </section>
 
-<!-- ABOUT US -->
+<!-- =========================
+     ABOUT US
+========================= -->
 
 <section class="page" id="about">
+
   <div class="about-box">
+
     <div class="eyebrow">MORE THAN JUST CLOTHING</div>
 
-    <h1>WEAR YOUR <span>CONFIDENCE.</span></h1>
+    <h1>
+      WEAR YOUR
+      <span>CONFIDENCE.</span>
+    </h1>
 
     <p>
       DRIPPINN is a streetwear brand built around individuality,
@@ -1401,33 +1996,27 @@ img { display: block; max-width: 100%; }
     <button class="red-button" onclick="showPage('collection')">
       EXPLORE COLLECTION
     </button>
+
   </div>
 </section>
 
-<!-- THANK YOU -->
+<!-- =========================
+     THANK YOU
+========================= -->
 
 <section class="page" id="thankyou">
   <div class="thankyou-overlay"></div>
-  <div class="thankyou-message">
-    <h1>THANK YOU!</h1>
-    <p>Thank you for choosing DRIPPINN.</p>
-  </div>
 </section>
-
-<!-- PACKING ANIMATION OVERLAY -->
-
-<div id="packingAnimation" aria-hidden="true">
-  <div class="animation-flash" id="animationFlash"></div>
-</div>
 
 <script>
 /* =========================
-   SETTINGS AND CART DATA
+   STORE DATA
 ========================= */
 
 const PRODUCT_PRICE = 1299;
 
 let selectedSize = "M";
+
 let cart = {
   quantity: 0,
   size: "M"
@@ -1443,21 +2032,23 @@ const pageNames = [
 ];
 
 let thankYouTimer = null;
-let mascotSwapTimer = null;
-let animationRunning = false;
 
 /* =========================
    PAGE NAVIGATION
 ========================= */
 
 function showPage(name) {
+
   const home = document.getElementById("home");
   const collection = document.getElementById("collection");
 
   if (name === "home" || name === "collection") {
+
     pageNames
       .filter(id => id !== "home" && id !== "collection")
-      .forEach(id => document.getElementById(id).classList.remove("active"));
+      .forEach(id => {
+        document.getElementById(id).classList.remove("active");
+      });
 
     home.classList.add("active");
     collection.classList.add("active");
@@ -1472,6 +2063,7 @@ function showPage(name) {
     });
 
   } else {
+
     pageNames.forEach(id => {
       document.getElementById(id).classList.remove("active");
     });
@@ -1481,16 +2073,30 @@ function showPage(name) {
     document.getElementById("mainNav").style.display =
       name === "thankyou" ? "none" : "block";
 
-    window.scrollTo({ top: 0, behavior: "smooth" });
+    window.scrollTo({
+      top: 0,
+      behavior: "smooth"
+    });
+
     updateNavigation(name);
   }
 
-  if (name === "cart") updateCart();
+  if (name === "cart") {
+    updateCart();
+  }
 }
 
+/* =========================
+   NAVIGATION ACTIVE STATES
+========================= */
+
 function updateNavigation(name) {
+
   const buttons = document.querySelectorAll(".nav-item");
-  buttons.forEach(button => button.classList.remove("selected"));
+
+  buttons.forEach(button => {
+    button.classList.remove("selected");
+  });
 
   const index = {
     collection: 0,
@@ -1499,35 +2105,34 @@ function updateNavigation(name) {
     cart: 3
   }[name];
 
-  if (index !== undefined && buttons[index]) {
+  if (index !== undefined) {
     buttons[index].classList.add("selected");
   }
 }
+
+/* =========================
+   PRODUCT
+========================= */
 
 function openProduct() {
   showPage("product");
 }
 
-/* =========================
-   SIZE SELECTION
-========================= */
-
 function selectSize(button, size) {
+
   selectedSize = size;
 
-  document.querySelectorAll(".size-button").forEach(b => {
-    b.classList.remove("active");
+  document.querySelectorAll(".size-button").forEach(item => {
+    item.classList.remove("active");
   });
 
   button.classList.add("active");
+
   document.getElementById("selectedSizeLabel").textContent = size;
 }
 
-/* =========================
-   FRONT / BACK / MODEL
-========================= */
-
 function changeView(view, button) {
+
   const paths = {
     front: "assets/octopus-front.png",
     back: "assets/octopus-back.png",
@@ -1539,13 +2144,14 @@ function changeView(view, button) {
   img.style.opacity = "0";
   img.style.transform = "scale(.9) rotateY(12deg)";
 
-  document.querySelectorAll(".viewer-button").forEach(b => {
-    b.classList.remove("active");
+  document.querySelectorAll(".viewer-button").forEach(item => {
+    item.classList.remove("active");
   });
 
   button.classList.add("active");
 
   setTimeout(() => {
+
     img.onload = () => {
       img.style.opacity = "1";
       img.style.transform = "scale(1) rotateY(0)";
@@ -1557,360 +2163,134 @@ function changeView(view, button) {
       img.style.opacity = "1";
       img.style.transform = "scale(1) rotateY(0)";
     }
+
   }, 180);
 }
 
 /* =========================
-   PACKING ANIMATION HELPERS
+   FLYING SHIRT ANIMATION
 ========================= */
-
-const animationLayer = document.getElementById("packingAnimation");
-
-function sleep(ms) {
-  return new Promise(resolve => setTimeout(resolve, ms));
-}
 
 function getCartTarget() {
-  return document.querySelector(".nav-cart-button");
+
+  return document.querySelector(
+    ".nav-group.right .nav-item:last-child"
+  );
 }
 
-function getCenterRect(width, height) {
-  return {
-    x: window.innerWidth / 2,
-    y: window.innerHeight / 2,
-    width,
-    height
-  };
-}
-
-function getElementRect(element) {
-  const rect = element.getBoundingClientRect();
-
-  return {
-    x: rect.left + rect.width / 2,
-    y: rect.top + rect.height / 2,
-    width: rect.width,
-    height: rect.height
-  };
-}
-
-function createAnimationImage(src, rect, width, height) {
-  const image = document.createElement("img");
-
-  image.className = "animation-image";
-  image.src = src;
-  image.alt = "";
-
-  image.style.left = rect.x + "px";
-  image.style.top = rect.y + "px";
-  image.style.width = width + "px";
-  image.style.height = height + "px";
-
-  animationLayer.appendChild(image);
-
-  return image;
-}
-
-async function moveAnimationImage(
-  image,
-  destination,
-  duration,
-  rotation = 0,
-  finalScale = 1
-) {
-  const startX = parseFloat(image.style.left);
-  const startY = parseFloat(image.style.top);
-
-  const dx = destination.x - startX;
-  const dy = destination.y - startY;
-
-  const animation = image.animate([
-    {
-      translate: "0px 0px",
-      rotate: "0deg",
-      scale: 1,
-      opacity: 1
-    },
-    {
-      translate: `${dx}px ${dy}px`,
-      rotate: `${rotation}deg`,
-      scale: finalScale,
-      opacity: 1
-    }
-  ], {
-    duration,
-    easing: "cubic-bezier(.22,.75,.22,1)",
-    fill: "forwards"
-  });
-
-  await animation.finished;
-
-  image.style.left = destination.x + "px";
-  image.style.top = destination.y + "px";
-  image.style.translate = `${dx}px ${dy}px`;
-  image.style.rotate = `${rotation}deg`;
-  image.style.scale = finalScale;
-}
-
-function replaceAnimationImage(oldImage, src, rect, width, height) {
-  if (oldImage) oldImage.remove();
-
-  const image = createAnimationImage(src, rect, width, height);
-
-  const flash = document.getElementById("animationFlash");
-  flash.classList.remove("show");
-  void flash.offsetWidth;
-  flash.classList.add("show");
-
-  return image;
-}
-
-function clearPackingAnimation() {
-  animationLayer.innerHTML = '<div class="animation-flash" id="animationFlash"></div>';
-  animationLayer.classList.remove("active");
-}
-
-/* =========================
-   COMPLETE PACKING SEQUENCE
-========================= */
-
-async function playPackingAnimation(sourceElement) {
-  if (animationRunning) return false;
-
-  animationRunning = true;
-  animationLayer.classList.add("active");
+function flyShirtToCart(sourceElement, done) {
 
   const target = getCartTarget();
 
   if (!sourceElement || !target) {
-    clearPackingAnimation();
-    animationRunning = false;
-    return false;
+    if (done) done();
+    return;
   }
 
-  const shirtStart = getElementRect(sourceElement);
-  const cartRect = getElementRect(target);
+  const from = sourceElement.getBoundingClientRect();
+  const to = target.getBoundingClientRect();
 
-  const center = getCenterRect(310, 350);
-  const boxCenter = getCenterRect(390, 340);
+  const clone = document.createElement("img");
 
-  try {
-    /*
-      STEP 1:
-      Original T-shirt comes forward and flips.
-    */
+  clone.src =
+    sourceElement.currentSrc ||
+    sourceElement.src ||
+    "assets/octopus-front.png";
 
-    let image = createAnimationImage(
-      sourceElement.currentSrc || sourceElement.src,
-      shirtStart,
-      Math.max(100, shirtStart.width),
-      Math.max(120, shirtStart.height)
-    );
+  clone.className = "flying-shirt";
+  clone.alt = "";
 
-    await moveAnimationImage(image, center, 650, 360, 1.25);
+  clone.style.left =
+    (from.left + from.width / 2) + "px";
 
-    /*
-      STEP 2:
-      T-shirt changes into the folded T-shirt
-      during the transition.
-    */
+  clone.style.top =
+    (from.top + from.height / 2) + "px";
 
-    image = replaceAnimationImage(
-      image,
-      "assets/folded-tshirt.png",
-      center,
-      280,
-      300
-    );
+  clone.style.width =
+    Math.max(70, from.width) + "px";
 
-    await sleep(180);
+  clone.style.transform =
+    "translate(-50%,-50%) scale(1) rotate(0deg)";
 
-    await image.animate([
-      { rotate: "0deg", scale: 1, opacity: 1 },
-      { rotate: "180deg", scale: .8, opacity: .9 },
-      { rotate: "360deg", scale: .72, opacity: 1 }
-    ], {
-      duration: 600,
-      easing: "ease-in-out",
-      fill: "forwards"
-    }).finished;
+  document.body.appendChild(clone);
 
-    /*
-      STEP 3:
-      Closed box emerges from the Cart button
-      and travels to the centre.
-    */
+  const dx =
+    (to.left + to.width / 2) -
+    (from.left + from.width / 2);
 
-    const boxStart = {
-      x: cartRect.x,
-      y: cartRect.y,
-      width: 35,
-      height: 35
-    };
+  const dy =
+    (to.top + to.height / 2) -
+    (from.top + from.height / 2);
 
-    let box = createAnimationImage(
-      "assets/box-closed.png",
-      boxStart,
-      35,
-      35
-    );
+  const animation = clone.animate([
 
-    await moveAnimationImage(box, boxCenter, 750, 540, 1);
+    {
+      transform:
+        "translate(-50%,-50%) translate3d(0,0,0) scale(1) rotate(0deg)",
+      opacity: 1
+    },
 
-    /*
-      STEP 4:
-      Box opens.
-      The folded shirt moves towards the box.
-    */
+    {
+      transform:
+        `translate(-50%,-50%) translate3d(${dx * .55}px,${dy * .55}px,0) scale(.42) rotate(300deg)`,
+      opacity: 1,
+      offset: .72
+    },
 
-    box = replaceAnimationImage(
-      box,
-      "assets/box-open-empty.png",
-      boxCenter,
-      390,
-      340
-    );
+    {
+      transform:
+        `translate(-50%,-50%) translate3d(${dx}px,${dy}px,0) scale(.035) rotate(650deg)`,
+      opacity: .05
+    }
 
-    image = replaceAnimationImage(
-      image,
-      "assets/folded-tshirt.png",
-      {
-        x: boxCenter.x,
-        y: boxCenter.y - 100,
-        width: 200,
-        height: 210
-      },
-      200,
-      210
-    );
+  ], {
+    duration: 1250,
+    easing: "cubic-bezier(.22,.75,.22,1)",
+    fill: "forwards"
+  });
 
-    await image.animate([
-      {
-        translate: "0px 0px",
-        scale: 1,
-        rotate: "0deg",
-        opacity: 1
-      },
-      {
-        translate: "0px 100px",
-        scale: .58,
-        rotate: "20deg",
-        opacity: 1
-      },
-      {
-        translate: "0px 120px",
-        scale: .5,
-        rotate: "0deg",
-        opacity: 0
-      }
-    ], {
-      duration: 650,
-      easing: "ease-in-out",
-      fill: "forwards"
-    }).finished;
+  animation.onfinish = () => {
 
-    image.remove();
+    clone.remove();
 
-    /*
-      STEP 5:
-      Show the actual composite image:
-      open box with the folded T-shirt inside.
-    */
+    if (sourceElement.classList) {
+      sourceElement.classList.remove("restocking");
+      void sourceElement.offsetWidth;
+      sourceElement.classList.add("restocking");
+    }
 
-    box = replaceAnimationImage(
-      box,
-      "assets/box-open-tshirt.png",
-      boxCenter,
-      390,
-      340
-    );
-
-    await box.animate([
-      { rotate: "0deg", scale: 1 },
-      { rotate: "8deg", scale: 1.05 },
-      { rotate: "-5deg", scale: 1 },
-      { rotate: "0deg", scale: 1 }
-    ], {
-      duration: 650,
-      easing: "ease-in-out",
-      fill: "forwards"
-    }).finished;
-
-    /*
-      STEP 6:
-      Box closes.
-    */
-
-    box = replaceAnimationImage(
-      box,
-      "assets/box-closed.png",
-      boxCenter,
-      390,
-      340
-    );
-
-    await sleep(200);
-
-    /*
-      STEP 7:
-      Closed box flies into the Cart button.
-    */
-
-    await moveAnimationImage(box, cartRect, 850, 720, .045);
-
-    box.remove();
-
-    await sleep(100);
-
-    clearPackingAnimation();
-    animationRunning = false;
-
-    return true;
-
-  } catch (error) {
-    console.error("Packing animation error:", error);
-    clearPackingAnimation();
-    animationRunning = false;
-    return false;
-  }
+    if (done) done();
+  };
 }
 
 /* =========================
-   ADD FROM COLLECTION
+   ADD TO CART
 ========================= */
 
-async function addFromRack(event, button) {
-  event.stopPropagation();
+function addFromRack(event, button) {
 
-  if (animationRunning) return;
+  event.stopPropagation();
 
   const slot = button.closest(".rack-slot");
   const shirt = slot?.querySelector(".rack-shirt");
 
-  if (!shirt) return;
+  flyShirtToCart(shirt, () => {
 
-  const completed = await playPackingAnimation(shirt);
-
-  if (completed) {
     cart.quantity += 1;
     cart.size = selectedSize;
+
     updateCart();
     updateCartCount();
-  }
+
+  });
 }
 
-/* =========================
-   ADD FROM PRODUCT PAGE
-========================= */
-
-async function addToCart() {
-  if (animationRunning) return;
+function addToCart() {
 
   const shirt = document.getElementById("productImage");
 
-  const completed = await playPackingAnimation(shirt);
+  flyShirtToCart(shirt, () => {
 
-  if (completed) {
     cart.quantity += 1;
     cart.size = selectedSize;
 
@@ -1918,7 +2298,8 @@ async function addToCart() {
     updateCartCount();
 
     showPage("cart");
-  }
+
+  });
 }
 
 /* =========================
@@ -1926,14 +2307,17 @@ async function addToCart() {
 ========================= */
 
 function updateCartCount() {
-  document.getElementById("navCartCount").textContent = cart.quantity;
+
+  document.getElementById("navCartCount").textContent =
+    cart.quantity;
 }
 
 /* =========================
-   CART DISPLAY
+   UPDATE CART
 ========================= */
 
 function updateCart() {
+
   const holder = document.getElementById("cartItems");
   const summary = document.getElementById("orderSummary");
   const rack = document.getElementById("cartRackShirts");
@@ -1944,11 +2328,13 @@ function updateCart() {
   updateCartCount();
 
   if (cart.quantity === 0) {
+
     holder.innerHTML = `
       <div class="empty-cart">
         <h2>YOUR CART IS EMPTY</h2>
         <p>Looks like you haven't picked your drip yet.</p>
-        <button class="red-button" onclick="showPage('collection')">
+        <button class="red-button"
+          onclick="showPage('collection')">
           EXPLORE COLLECTION
         </button>
       </div>
@@ -1956,29 +2342,26 @@ function updateCart() {
 
     summary.style.display = "none";
     rack.innerHTML = "";
+
     return;
   }
 
   rack.innerHTML = "";
 
-  const visibleShirts = Math.min(cart.quantity, 4);
+  rack.style.setProperty(
+    "--shirt-count",
+    Math.min(cart.quantity, 4)
+  );
 
-  for (let i = 0; i < visibleShirts; i++) {
+  for (let i = 0; i < Math.min(cart.quantity, 4); i++) {
+
     const img = document.createElement("img");
+
     img.src = "assets/octopus-front.png";
     img.alt = "The Octopus Tee " + (i + 1);
-    img.onerror = () => {
-      img.style.display = "none";
-    };
 
     rack.appendChild(img);
   }
-
-  const extraText = cart.quantity > 4
-    ? `<p style="text-align:center;font-size:10px;color:#ddd;margin-top:8px">
-         + ${cart.quantity - 4} MORE T-SHIRT(S)
-       </p>`
-    : "";
 
   holder.innerHTML = `
     <div class="cart-item">
@@ -1994,18 +2377,18 @@ function updateCart() {
       </div>
 
       <div class="quantity-control">
-        <button onclick="changeQuantity(-1)">−</button>
+        <button onclick="changeQuantity(-1)" aria-label="Decrease quantity">−</button>
         <span>${cart.quantity}</span>
-        <button onclick="changeQuantity(1)">+</button>
+        <button onclick="changeQuantity(1)" aria-label="Increase quantity">+</button>
       </div>
 
       <button class="remove-button"
-        onclick="removeFromCart()" aria-label="Remove item">
+        onclick="removeFromCart()"
+        aria-label="Remove item">
         ×
       </button>
 
     </div>
-    ${extraText}
   `;
 
   const amount = PRODUCT_PRICE * cart.quantity;
@@ -2020,35 +2403,46 @@ function updateCart() {
 }
 
 /* =========================
-   QUANTITY CONTROLS
+   CART QUANTITY
 ========================= */
 
 function changeQuantity(delta) {
-  cart.quantity = Math.max(0, cart.quantity + delta);
+
+  cart.quantity = Math.max(
+    0,
+    cart.quantity + delta
+  );
+
   updateCart();
 }
 
 function removeFromCart() {
+
   cart.quantity = 0;
+
   updateCart();
 }
 
 /* =========================
-   THANK YOU PAGE
+   THANK YOU
 ========================= */
 
 function showThankYou() {
-  // Demo only: no actual order or payment is processed.
+
+  // Demo visual only. No real payment or order is processed.
 
   showPage("thankyou");
 
   clearTimeout(thankYouTimer);
 
   thankYouTimer = setTimeout(() => {
+
     cart.quantity = 0;
-    updateCart();
+
     updateCartCount();
+
     showPage("home");
+
   }, 3000);
 }
 
@@ -2057,6 +2451,7 @@ function showThankYou() {
 ========================= */
 
 window.addEventListener("load", () => {
+
   updateCartCount();
   updateCart();
 
@@ -2069,34 +2464,52 @@ window.addEventListener("load", () => {
   const bubble = document.querySelector(".welcome-bubble");
 
   const switchMascot = () => {
+
     if (mascot.dataset.switched === "true") return;
 
     mascot.dataset.switched = "true";
+
     mascot.classList.add("is-switching");
 
     setTimeout(() => {
+
       mascot.src = "assets/mascot-scroll.png";
-      mascot.alt = "DRIPPINN mascot pointing down to the collection";
+
+      mascot.alt =
+        "DRIPPINN mascot pointing down to the collection";
+
       mascot.classList.remove("is-switching");
+
     }, 220);
   };
 
-  bubble.addEventListener("animationend", switchMascot, { once: true });
+  bubble.addEventListener(
+    "animationend",
+    switchMascot,
+    { once: true }
+  );
 
-  mascotSwapTimer = setTimeout(switchMascot, 1900);
+  // Fallback if animation events are unavailable.
+  setTimeout(switchMascot, 1900);
+
 });
 
 /* =========================
-   HOMEPAGE / COLLECTION SCROLL
+   HOME / COLLECTION SCROLL
 ========================= */
 
 window.addEventListener("scroll", () => {
+
+  const home = document.getElementById("home");
+  const collection = document.getElementById("collection");
+
   if (
-    document.getElementById("home").classList.contains("active") &&
-    document.getElementById("collection").classList.contains("active")
+    home.classList.contains("active") &&
+    collection.classList.contains("active")
   ) {
+
     const marker =
-      document.getElementById("collection").getBoundingClientRect().top;
+      collection.getBoundingClientRect().top;
 
     if (marker < window.innerHeight * .55) {
       updateNavigation("collection");
@@ -2104,6 +2517,7 @@ window.addEventListener("scroll", () => {
       updateNavigation("home");
     }
   }
+
 }, { passive: true });
 
 </script>
